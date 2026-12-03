@@ -207,7 +207,7 @@
   <!-- ==================== 1. CABEÇALHO FIXO MINIMALISTA ==================== -->
   <header id="main-header" class="fixed top-0 inset-x-0 z-40 transition-all duration-300 bg-linen/90 backdrop-blur-md border-b border-sandDark/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20">
+      <div class="flex items-center justify-between h-16 sm:h-20">
         <!-- Assinatura Editorial + CRP -->
         <a href="#inicio" class="group flex flex-col focus:outline-none">
           <span class="font-serif text-xl sm:text-2xl font-semibold tracking-tight text-moss group-hover:text-mossLight transition-colors leading-none">
@@ -220,11 +220,11 @@
 
         <!-- Navegação Desktop -->
         <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-warmgray" aria-label="Navegação principal">
-          <a href="#sobre" class="hover:text-moss transition-colors py-2">Sobre</a>
           <a href="#atendimento" class="hover:text-moss transition-colors py-2">Atendimento</a>
+          <a href="#sobre" class="hover:text-moss transition-colors py-2">Sobre</a>
           <a href="#consultorio" class="hover:text-moss transition-colors py-2">Consultório</a>
-          <a href="#textos" class="hover:text-moss transition-colors py-2">Textos</a>
           <a href="#duvidas" class="hover:text-moss transition-colors py-2">Dúvidas</a>
+          <a href="#textos" class="hover:text-moss transition-colors py-2">Textos</a>
           <a href="#contato" class="hover:text-moss transition-colors py-2">Contato</a>
         </nav>
 
@@ -256,15 +256,15 @@
     <!-- Menu Mobile -->
     <div id="mobile-menu" class="lg:hidden bg-linen border-t border-sandDark/80 shadow-editorial hidden">
       <nav class="px-6 py-5 space-y-1 flex flex-col" aria-label="Navegação mobile">
-        <a href="#sobre" onclick="closeMobileMenu()" class="py-3 px-3 rounded-xl text-base font-medium text-charcoal hover:bg-sand transition-colors">Sobre</a>
         <a href="#atendimento" onclick="closeMobileMenu()" class="py-3 px-3 rounded-xl text-base font-medium text-charcoal hover:bg-sand transition-colors">Atendimento</a>
+        <a href="#sobre" onclick="closeMobileMenu()" class="py-3 px-3 rounded-xl text-base font-medium text-charcoal hover:bg-sand transition-colors">Sobre</a>
         <a href="#consultorio" onclick="closeMobileMenu()" class="py-3 px-3 rounded-xl text-base font-medium text-charcoal hover:bg-sand transition-colors">Consultório</a>
-        <a href="#textos" onclick="closeMobileMenu()" class="py-3 px-3 rounded-xl text-base font-medium text-charcoal hover:bg-sand transition-colors">Textos</a>
         <a href="#duvidas" onclick="closeMobileMenu()" class="py-3 px-3 rounded-xl text-base font-medium text-charcoal hover:bg-sand transition-colors">Dúvidas</a>
+        <a href="#textos" onclick="closeMobileMenu()" class="py-3 px-3 rounded-xl text-base font-medium text-charcoal hover:bg-sand transition-colors">Textos</a>
         <a href="#contato" onclick="closeMobileMenu()" class="py-3 px-3 rounded-xl text-base font-medium text-charcoal hover:bg-sand transition-colors">Contato</a>
         <div class="pt-4 mt-2 border-t border-sandDark flex flex-col gap-2.5">
           <a href="https://wa.me/5516992128927?text=Ol%C3%A1%2C%20Fabio.%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20sobre%20disponibilidade%20para%20uma%20primeira%20conversa." data-whatsapp-link="" data-track-source="mobile_menu_cta" target="_blank" rel="noopener noreferrer" class="w-full text-center py-3.5 px-5 rounded-xl bg-moss text-linen font-medium text-sm shadow-soft">
-            Agendar primeira conversa no WhatsApp
+            Agendar conversa no WhatsApp
           </a>
           
         </div>
@@ -274,41 +274,41 @@
 
   <main>
     <!-- ==================== 2. HERO (PRIMEIRA DOBRA DE CONVERSÃO) ==================== -->
-    <section id="inicio" class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28 overflow-hidden">
+    <section id="inicio" class="relative pt-24 pb-12 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28 overflow-hidden">
       <!-- Elementos atmosféricos discretos -->
       <div class="pointer-events-none absolute -top-24 right-0 w-[34rem] h-[34rem] rounded-full bg-sand/85 blur-3xl opacity-75 -z-10"></div>
       <div class="pointer-events-none absolute bottom-0 -left-24 w-96 h-96 rounded-full bg-terracotta/5 blur-3xl -z-10"></div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-14 items-center">
           <!-- Coluna Esquerda: Mensagem Principal + CTAs -->
-          <div class="lg:col-span-7 space-y-6 sm:space-y-7 reveal visible">
+          <div class="lg:col-span-7 space-y-4 sm:space-y-7 reveal visible">
             <!-- Selo discreto com CRP -->
-            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-sand border border-sandDark/90 text-xs sm:text-sm font-medium text-moss">
+            <div class="hidden sm:inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-sand border border-sandDark/90 text-xs sm:text-sm font-medium text-moss">
               <span class="w-2 h-2 rounded-full bg-terracotta"></span>
               <span>Psicologia Clínica &amp; Psicanálise • CRP 06/132526</span>
             </div>
 
             <!-- Headline H1 -->
-            <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.75rem] font-medium text-charcoal leading-[1.1] tracking-tight">
+            <h1 class="font-serif text-[2.2rem] sm:text-5xl lg:text-[3.75rem] font-medium text-charcoal leading-[1.08] tracking-tight">
               Um espaço de escuta ética, singular e qualificada.
             </h1>
 
             <!-- Subtítulo -->
             <p class="text-base sm:text-lg text-warmgray leading-relaxed max-w-2xl">
-              Sou <strong class="font-semibold text-charcoal">Fabio Meirelles Alves</strong>, psicólogo e psicanalista, com graduação e mestrado em Psicologia pela USP. Há mais de 10 anos atendo adolescentes e adultos, presencialmente em Ribeirão Preto e online.
+              Sou <strong class="font-semibold text-charcoal">Fabio Meirelles Alves</strong>, psicólogo e psicanalista, com graduação e mestrado em Psicologia pela USP. Há mais de 10 anos atendo adolescentes e adultos, presencialmente no Jardim América (Ribeirão Preto) e online.
             </p>
 
             <!-- Botões de Conversão -->
-            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
-              <a href="https://wa.me/5516992128927?text=Ol%C3%A1%2C%20Fabio.%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20sobre%20disponibilidade%20para%20uma%20primeira%20conversa." data-whatsapp-link="" data-track-source="hero_primary_cta" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-moss hover:bg-mossDark text-linen text-sm sm:text-base font-medium shadow-editorial transition-all duration-200 hover:-translate-y-0.5">
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1 sm:pt-2">
+              <a href="https://wa.me/5516992128927?text=Ol%C3%A1%2C%20Fabio.%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20sobre%20disponibilidade%20para%20uma%20primeira%20conversa." data-whatsapp-link="" data-track-source="hero_primary_cta" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-moss hover:bg-mossDark text-linen text-sm sm:text-base font-medium shadow-editorial transition-all duration-200 hover:-translate-y-0.5">
                 <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M12.031 2c-5.516 0-9.998 4.482-9.998 9.998 0 1.763.461 3.485 1.335 5.002L2 22l5.134-1.347a9.954 9.954 0 004.897 1.281h.004c5.515 0 9.997-4.482 9.997-9.998 0-2.671-1.04-5.182-2.929-7.07A9.935 9.935 0 0012.031 2zm5.828 14.213c-.246.693-1.434 1.326-1.996 1.409-.513.076-1.179.108-1.903-.122-.438-.139-1.002-.326-1.724-.638-3.033-1.31-5.014-4.37-5.166-4.573-.151-.202-1.233-1.641-1.233-3.131 0-1.49.78-2.223 1.057-2.526.277-.303.604-.379.806-.379.201 0 .403.002.579.01.186.009.435-.071.681.52.252.606.856 2.094.931 2.246.076.151.126.328.025.53-.101.202-.151.328-.302.505-.151.177-.318.395-.454.53-.151.151-.309.316-.133.619.177.303.785 1.295 1.685 2.098 1.157 1.032 2.133 1.352 2.435 1.503.303.151.479.126.655-.076.177-.202.756-.883.957-1.186.202-.303.403-.253.681-.151.277.101 1.764.832 2.066.984.303.151.504.227.579.354.076.126.076.732-.17 1.425z"></path>
                 </svg>
-                <span>Agendar primeira conversa no WhatsApp</span>
+                <span>Agendar conversa no WhatsApp</span>
               </a>
 
-              <a href="#atendimento" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl border border-moss/30 hover:border-moss text-moss hover:bg-moss/5 text-sm sm:text-base font-medium transition-all duration-200">
+              <a href="#atendimento" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 sm:px-6 sm:py-4 rounded-2xl border border-moss/30 hover:border-moss text-moss hover:bg-moss/5 text-sm sm:text-base font-medium transition-all duration-200">
                 <span>Como funciona o atendimento</span>
                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3"></path>
@@ -331,9 +331,9 @@
               <!-- Moldura deslocada em terracota suave -->
               <div class="absolute -inset-3 sm:-inset-4 rounded-[2rem] border border-terracotta/30 translate-x-2 translate-y-2 pointer-events-none"></div>
 
-              <div id="slot-hero" data-img-slot="hero" data-loaded="true" class="group relative aspect-[4/5] w-full rounded-[1.75rem] overflow-hidden bg-sand shadow-editorial border border-sandDark/90">
+              <div id="slot-hero" data-img-slot="hero" data-loaded="true" class="group relative aspect-[4/4.6] sm:aspect-[4/5] w-full rounded-[1.75rem] overflow-hidden bg-sand shadow-editorial border border-sandDark/90">
                 <!-- Foto real (procura fotos/retrato-1.jpg na publicação; aceita upload local no preview) -->
-                <img id="img-hero" src="fotos/retrato-1.jpg" data-export-src="fotos/retrato-1.jpg" alt="Fabio Meirelles Alves — Psicólogo e Psicanalista em Ribeirão Preto e Online" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]">
+                <img id="img-hero" src="fotos/retrato-1.jpg" fetchpriority="high" decoding="async" data-export-src="fotos/retrato-1.jpg" alt="Fabio Meirelles Alves — Psicólogo e Psicanalista em Ribeirão Preto e Online" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]">
 
                 <!-- Placeholder editorial elegante -->
                 <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-br from-[#F5F0E8] via-[#EDE6DC] to-[#E4DACD] relative hidden">
@@ -381,9 +381,9 @@
     </section>
 
     <!-- ==================== 3. FAIXA DE CREDENCIAIS (TRUST BAR) ==================== -->
-    <section class="bg-sand border-y border-sandDark/90 py-10 sm:py-12">
+    <section class="bg-sand border-y border-sandDark/90 py-7 sm:py-12">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6 reveal visible">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-8 lg:gap-6 reveal visible">
           <!-- Credencial 1 -->
           <div class="flex items-start gap-4 lg:border-r lg:border-sandDark lg:pr-6">
             <span class="w-11 h-11 rounded-2xl bg-linen border border-sandDark flex items-center justify-center text-terracotta shrink-0">
@@ -440,200 +440,10 @@
       </div>
     </section>
 
-    <!-- ==================== 4. QUANDO BUSCAR ANÁLISE OU PSICOTERAPIA? ==================== -->
-    <section id="clinica" class="py-20 sm:py-28">
+    <!-- ==================== 4. MODALIDADES E ENTREVISTAS PRELIMINARES ==================== -->
+    <section id="atendimento" class="py-14 sm:py-24 lg:py-28">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-3xl mx-auto text-center mb-14 sm:mb-16 reveal visible">
-          <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Escuta Clínica</span>
-          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal mt-3 leading-tight">
-            Quando buscar análise ou psicoterapia?
-          </h2>
-          <p class="text-base sm:text-lg text-warmgray mt-5 leading-relaxed">
-            A procura por um psicanalista raramente nasce de uma fórmula pronta. Muitas vezes começa quando um mal-estar insiste, uma escolha paralisa ou surge a necessidade de falar livremente em um espaço sem julgamentos.
-          </p>
-        </div>
-
-        <!-- 6 Cards Elegantes -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
-          <!-- Card 1 -->
-          <article class="reveal group bg-white/85 hover:bg-white rounded-3xl p-8 border border-sandDark/80 hover:border-terracotta/45 shadow-soft hover:shadow-editorial transition-all duration-300 visible">
-            <div class="w-12 h-12 rounded-2xl bg-sand flex items-center justify-center text-moss group-hover:bg-moss group-hover:text-linen transition-colors duration-300 mb-6">
-              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 12h2.25l2.25-6 3.75 12 2.25-6h6"></path>
-              </svg>
-            </div>
-            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">Ansiedade e angústia</h3>
-            <p class="text-sm sm:text-[15px] text-warmgray leading-relaxed">
-              Estado constante de alerta, inquietação difusa, aperto no peito ou pensamentos acelerados que sinalizam conflitos ainda sem lugar na palavra.
-            </p>
-          </article>
-
-          <!-- Card 2 -->
-          <article class="reveal group bg-white/85 hover:bg-white rounded-3xl p-8 border border-sandDark/80 hover:border-terracotta/45 shadow-soft hover:shadow-editorial transition-all duration-300 visible">
-            <div class="w-12 h-12 rounded-2xl bg-sand flex items-center justify-center text-moss group-hover:bg-moss group-hover:text-linen transition-colors duration-300 mb-6">
-              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"></path>
-              </svg>
-            </div>
-            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">Impasses nos relacionamentos</h3>
-            <p class="text-sm sm:text-[15px] text-warmgray leading-relaxed">
-              Dificuldades afetivas, conjugais ou familiares, conflitos ao estabelecer limites e sensação de desencontro nos vínculos mais importantes.
-            </p>
-          </article>
-
-          <!-- Card 3 -->
-          <article class="reveal group bg-white/85 hover:bg-white rounded-3xl p-8 border border-sandDark/80 hover:border-terracotta/45 shadow-soft hover:shadow-editorial transition-all duration-300 visible">
-            <div class="w-12 h-12 rounded-2xl bg-sand flex items-center justify-center text-moss group-hover:bg-moss group-hover:text-linen transition-colors duration-300 mb-6">
-              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18c-3.5 3.5-6 7-6 10.5a6 6 0 0012 0C18 10 15.5 6.5 12 3z"></path>
-              </svg>
-            </div>
-            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">Luto e transições de vida</h3>
-            <p class="text-sm sm:text-[15px] text-warmgray leading-relaxed">
-              Elaboração de perdas significativas, separações, mudanças de cidade ou país, parentalidade e travessias que exigem tempo e elaboração.
-            </p>
-          </article>
-
-          <!-- Card 4 -->
-          <article class="reveal group bg-white/85 hover:bg-white rounded-3xl p-8 border border-sandDark/80 hover:border-terracotta/45 shadow-soft hover:shadow-editorial transition-all duration-300 visible">
-            <div class="w-12 h-12 rounded-2xl bg-sand flex items-center justify-center text-moss group-hover:bg-moss group-hover:text-linen transition-colors duration-300 mb-6">
-              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"></path>
-              </svg>
-            </div>
-            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">Esgotamento emocional e trabalho</h3>
-            <p class="text-sm sm:text-[15px] text-warmgray leading-relaxed">
-              Cansaço persistente, autocobrança excessiva, perda de sentido na rotina profissional e dificuldade de sustentar o ritmo imposto pelo cotidiano.
-            </p>
-          </article>
-
-          <!-- Card 5 -->
-          <article class="reveal group bg-white/85 hover:bg-white rounded-3xl p-8 border border-sandDark/80 hover:border-terracotta/45 shadow-soft hover:shadow-editorial transition-all duration-300 visible">
-            <div class="w-12 h-12 rounded-2xl bg-sand flex items-center justify-center text-moss group-hover:bg-moss group-hover:text-linen transition-colors duration-300 mb-6">
-              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"></path>
-              </svg>
-            </div>
-            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">Repetições que geram sofrimento</h3>
-            <p class="text-sm sm:text-[15px] text-warmgray leading-relaxed">
-              A percepção de reviver histórias, escolhas ou impasses muito parecidos, mesmo quando racionalmente você deseja fazer diferente.
-            </p>
-          </article>
-
-          <!-- Card 6 -->
-          <article class="reveal group bg-white/85 hover:bg-white rounded-3xl p-8 border border-sandDark/80 hover:border-terracotta/45 shadow-soft hover:shadow-editorial transition-all duration-300 visible">
-            <div class="w-12 h-12 rounded-2xl bg-sand flex items-center justify-center text-moss group-hover:bg-moss group-hover:text-linen transition-colors duration-300 mb-6">
-              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"></path>
-              </svg>
-            </div>
-            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">Desejo de autoconhecimento</h3>
-            <p class="text-sm sm:text-[15px] text-warmgray leading-relaxed">
-              A busca por compreender melhor a própria história, questionar certezas cristalizadas e abrir espaço para escolhas mais autênticas.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 5. SOBRE FABIO MEIRELLES ALVES ==================== -->
-    <section id="sobre" class="py-20 sm:py-28 bg-sand border-y border-sandDark/80">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          <!-- Coluna Esquerda: Foto de Retrato 2 -->
-          <div class="lg:col-span-5 reveal visible">
-            <div class="relative max-w-md mx-auto lg:max-w-none">
-              <div id="slot-about" data-img-slot="about" data-loaded="true" class="group relative aspect-[3/4] w-full rounded-[1.75rem] overflow-hidden bg-linen shadow-editorial border border-sandDark">
-                <img id="img-about" src="fotos/retrato-2.jpg" data-export-src="fotos/retrato-2.jpg" alt="Fabio Meirelles Alves — Psicólogo e Psicanalista" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]">
-
-                <!-- Placeholder editorial -->
-                <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-b from-[#FAF8F5] to-[#E9DFD3] relative hidden">
-                  <svg class="absolute inset-0 w-full h-full opacity-35 pointer-events-none" viewBox="0 0 360 480" fill="none" preserveAspectRatio="xMidYMid slice">
-                    <path d="M36 36 H324 V444 H36 Z" stroke="#1F3633" stroke-opacity="0.18" stroke-width="1"></path>
-                    <path d="M36 340 Q180 280 324 340" stroke="#A67B5B" stroke-width="0.9" stroke-opacity="0.55"></path>
-                    <circle cx="180" cy="175" r="72" stroke="#1F3633" stroke-opacity="0.2" stroke-width="1"></circle>
-                  </svg>
-
-                  <div class="relative z-10 flex flex-col items-center max-w-xs">
-                    <div class="w-14 h-14 rounded-2xl bg-sand border border-sandDark flex items-center justify-center text-terracotta mb-5">
-                      <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"></path>
-                      </svg>
-                    </div>
-                    <span class="text-[11px] uppercase tracking-[0.18em] text-terracotta font-semibold mb-2">
-                      fotos/retrato-2.jpg
-                    </span>
-                    <p class="font-serif text-2xl text-moss font-medium leading-snug mb-2">
-                      Foto de Retrato 2
-                    </p>
-                    <p class="text-xs text-warmgray leading-relaxed mb-6">
-                      Segunda foto pessoal (ex.: segunda foto no sofá).
-                    </p>
-                    
-                  </div>
-                </div>
-
-                <!-- Overlay troca no preview -->
-                
-              </div>
-            </div>
-          </div>
-
-          <!-- Coluna Direita: Biografia e Formação -->
-          <div class="lg:col-span-7 space-y-6 reveal visible">
-            <div>
-              <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Sobre mim</span>
-              <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal mt-3 leading-tight">
-                Fabio Meirelles Alves
-              </h2>
-              <p class="text-sm font-medium text-moss mt-2">
-                Psicólogo (CRP 06/132526) • Psicanalista • Graduação e Mestrado em Psicologia pela USP
-              </p>
-            </div>
-
-            <div class="space-y-4 text-base text-warmgray leading-relaxed">
-              <p>
-                Com mais de 10 anos de atuação clínica, dedico meu trabalho à escuta psicanalítica de adolescentes e adultos — acompanhando pessoas que atravessam momentos de sofrimento, dúvida, luto ou transformação.
-              </p>
-              <p>
-                Realizei minha <strong class="font-semibold text-charcoal">graduação e meu mestrado em Psicologia pela Universidade de São Paulo (USP)</strong>. Sustento minha prática no tripé que fundamenta a formação em psicanálise: estudo teórico contínuo, supervisão clínica e análise pessoal — sempre orientados pelo rigor ético e pelo respeito radical à singularidade de cada sujeito.
-              </p>
-              <p>
-                Acredito que não existem respostas padronizadas para a dor humana. No consultório presencial em Ribeirão Preto ou nos atendimentos online, ofereço um espaço reservado e consistente para que você possa escutar a própria história e construir caminhos mais habitáveis para a sua vida.
-              </p>
-            </div>
-
-            <!-- Formação e Pilares -->
-            <div class="pt-4 border-t border-sandDark">
-              <h3 class="text-xs uppercase tracking-[0.16em] text-moss font-semibold mb-4">Trajetória &amp; Credenciais</h3>
-              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm text-charcoal">
-                <li class="flex items-start gap-3 bg-linen/90 rounded-2xl p-4 border border-sandDark/70">
-                  <span class="w-2 h-2 rounded-full bg-terracotta mt-2 shrink-0"></span>
-                  <span><strong class="font-semibold">Graduação e Mestrado em Psicologia</strong> pela Universidade de São Paulo (USP)</span>
-                </li>
-                <li class="flex items-start gap-3 bg-linen/90 rounded-2xl p-4 border border-sandDark/70">
-                  <span class="w-2 h-2 rounded-full bg-terracotta mt-2 shrink-0"></span>
-                  <span><strong class="font-semibold">Psicólogo registrado</strong> no Conselho Regional — CRP 06/132526</span>
-                </li>
-                <li class="flex items-start gap-3 bg-linen/90 rounded-2xl p-4 border border-sandDark/70">
-                  <span class="w-2 h-2 rounded-full bg-terracotta mt-2 shrink-0"></span>
-                  <span><strong class="font-semibold">+10 anos de atuação clínica</strong> no atendimento psicanalítico a adolescentes e adultos</span>
-                </li>
-                <li class="flex items-start gap-3 bg-linen/90 rounded-2xl p-4 border border-sandDark/70">
-                  <span class="w-2 h-2 rounded-full bg-terracotta mt-2 shrink-0"></span>
-                  <span><strong class="font-semibold">Formação contínua em Psicanálise</strong>, supervisão e estudo permanente</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 6. MODALIDADES E ENTREVISTAS PRELIMINARES ==================== -->
-    <section id="atendimento" class="py-20 sm:py-28">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-3xl mx-auto text-center mb-14 reveal visible">
+        <div class="max-w-3xl mx-auto text-center mb-10 sm:mb-14 reveal visible">
           <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Como Funciona</span>
           <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal mt-3 leading-tight">
             Modalidades e Entrevistas Preliminares
@@ -641,21 +451,6 @@
           <p class="text-base sm:text-lg text-warmgray mt-4 leading-relaxed">
             Ofereço o mesmo rigor clínico, sigilo e presença ética no atendimento a adolescentes e adultos — seja no encontro presencial em Ribeirão Preto ou no atendimento online.
           </p>
-        </div>
-
-        <!-- Bloco Destaque: Entrevistas Preliminares -->
-        <div class="reveal bg-sand/85 rounded-3xl p-7 sm:p-10 border border-sandDark mb-10 flex flex-col md:flex-row items-start md:items-center gap-6 visible">
-          <div class="w-14 h-14 rounded-2xl bg-linen border border-sandDark flex items-center justify-center text-terracotta shrink-0">
-            <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"></path>
-            </svg>
-          </div>
-          <div>
-            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-moss mb-2">O que são as Entrevistas Preliminares?</h3>
-            <p class="text-sm sm:text-base text-warmgray leading-relaxed">
-              Na psicanálise, o trabalho começa com as <em>entrevistas preliminares</em>: são os primeiros encontros dedicados a escutar o que o traz neste momento, esclarecer suas dúvidas sobre o processo e avaliar em conjunto o início da análise. É também nesse espaço que combinamos diretamente a frequência das sessões, horários e honorários. Atendo exclusivamente na modalidade particular, com emissão de recibo oficial (CRP 06/132526) para solicitação de reembolso junto ao plano de saúde e Imposto de Renda.
-            </p>
-          </div>
         </div>
 
         <!-- 2 Cards Detalhados: Presencial e Online -->
@@ -743,13 +538,122 @@
             </a>
           </div>
         </div>
+
+        <!-- Bloco Destaque: Entrevistas Preliminares -->
+        <div class="reveal bg-sand/85 rounded-3xl p-7 sm:p-10 border border-sandDark mt-8 sm:mt-10 flex flex-col md:flex-row items-start md:items-center gap-6 visible">
+          <div class="w-14 h-14 rounded-2xl bg-linen border border-sandDark flex items-center justify-center text-terracotta shrink-0">
+            <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"></path>
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-moss mb-2">O que são as Entrevistas Preliminares?</h3>
+            <p class="text-sm sm:text-base text-warmgray leading-relaxed">
+              Na psicanálise, o trabalho começa com as <em>entrevistas preliminares</em>: são os primeiros encontros dedicados a escutar o que o traz neste momento, esclarecer suas dúvidas sobre o processo e avaliar em conjunto o início da análise. É também nesse espaço que combinamos diretamente a frequência das sessões, horários e honorários. Atendo exclusivamente na modalidade particular, com emissão de recibo oficial (CRP 06/132526) para solicitação de reembolso junto ao plano de saúde e Imposto de Renda.
+            </p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- ==================== 7. GALERIA DO CONSULTÓRIO (7 FOTOS + LIGHTBOX) ==================== -->
-    <section id="consultorio" class="py-20 sm:py-28 bg-sand/75 border-y border-sandDark/80">
+    <!-- ==================== 5. SOBRE FABIO MEIRELLES ALVES ==================== -->
+    <section id="sobre" class="py-14 sm:py-24 lg:py-28 bg-sand border-y border-sandDark/80">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal visible">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-9 lg:gap-16 items-center">
+          <!-- Coluna Esquerda: Foto de Retrato 2 -->
+          <div class="order-2 lg:order-1 lg:col-span-5 reveal visible">
+            <div class="relative max-w-md mx-auto lg:max-w-none">
+              <div id="slot-about" data-img-slot="about" data-loaded="true" class="group relative aspect-[4/3.5] sm:aspect-[3/4] w-full rounded-[1.75rem] overflow-hidden bg-linen shadow-editorial border border-sandDark">
+                <img id="img-about" src="fotos/retrato-2.jpg" data-export-src="fotos/retrato-2.jpg" alt="Fabio Meirelles Alves — Psicólogo e Psicanalista" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="w-full h-full object-cover object-[center_30%] transition-transform duration-700 group-hover:scale-[1.02]">
+
+                <!-- Placeholder editorial -->
+                <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-b from-[#FAF8F5] to-[#E9DFD3] relative hidden">
+                  <svg class="absolute inset-0 w-full h-full opacity-35 pointer-events-none" viewBox="0 0 360 480" fill="none" preserveAspectRatio="xMidYMid slice">
+                    <path d="M36 36 H324 V444 H36 Z" stroke="#1F3633" stroke-opacity="0.18" stroke-width="1"></path>
+                    <path d="M36 340 Q180 280 324 340" stroke="#A67B5B" stroke-width="0.9" stroke-opacity="0.55"></path>
+                    <circle cx="180" cy="175" r="72" stroke="#1F3633" stroke-opacity="0.2" stroke-width="1"></circle>
+                  </svg>
+
+                  <div class="relative z-10 flex flex-col items-center max-w-xs">
+                    <div class="w-14 h-14 rounded-2xl bg-sand border border-sandDark flex items-center justify-center text-terracotta mb-5">
+                      <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"></path>
+                      </svg>
+                    </div>
+                    <span class="text-[11px] uppercase tracking-[0.18em] text-terracotta font-semibold mb-2">
+                      fotos/retrato-2.jpg
+                    </span>
+                    <p class="font-serif text-2xl text-moss font-medium leading-snug mb-2">
+                      Foto de Retrato 2
+                    </p>
+                    <p class="text-xs text-warmgray leading-relaxed mb-6">
+                      Segunda foto pessoal (ex.: segunda foto no sofá).
+                    </p>
+                    
+                  </div>
+                </div>
+
+                <!-- Overlay troca no preview -->
+                
+              </div>
+            </div>
+          </div>
+
+          <!-- Coluna Direita: Biografia e Formação -->
+          <div class="order-1 lg:order-2 lg:col-span-7 space-y-6 reveal visible">
+            <div>
+              <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Sobre mim</span>
+              <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal mt-3 leading-tight">
+                Fabio Meirelles Alves
+              </h2>
+              <p class="text-sm font-medium text-moss mt-2">
+                Psicólogo (CRP 06/132526) • Psicanalista • Graduação e Mestrado em Psicologia pela USP
+              </p>
+            </div>
+
+            <div class="space-y-4 text-base text-warmgray leading-relaxed">
+              <p>
+                Com mais de 10 anos de atuação clínica, dedico meu trabalho à escuta psicanalítica de adolescentes e adultos — acompanhando pessoas que atravessam momentos de sofrimento, dúvida, luto ou transformação.
+              </p>
+              <p>
+                Realizei minha <strong class="font-semibold text-charcoal">graduação e meu mestrado em Psicologia pela Universidade de São Paulo (USP)</strong>. Sustento minha prática no tripé que fundamenta a formação em psicanálise: estudo teórico contínuo, supervisão clínica e análise pessoal — sempre orientados pelo rigor ético e pelo respeito radical à singularidade de cada sujeito.
+              </p>
+              <p>
+                Acredito que não existem respostas padronizadas para a dor humana. No consultório presencial em Ribeirão Preto ou nos atendimentos online, ofereço um espaço reservado e consistente para que você possa escutar a própria história e construir caminhos mais habitáveis para a sua vida.
+              </p>
+            </div>
+
+            <!-- Formação e Pilares -->
+            <div class="pt-4 border-t border-sandDark">
+              <h3 class="text-xs uppercase tracking-[0.16em] text-moss font-semibold mb-4">Trajetória &amp; Credenciais</h3>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm text-charcoal">
+                <li class="flex items-start gap-3 bg-linen/90 rounded-2xl p-4 border border-sandDark/70">
+                  <span class="w-2 h-2 rounded-full bg-terracotta mt-2 shrink-0"></span>
+                  <span><strong class="font-semibold">Graduação e Mestrado em Psicologia</strong> pela Universidade de São Paulo (USP)</span>
+                </li>
+                <li class="flex items-start gap-3 bg-linen/90 rounded-2xl p-4 border border-sandDark/70">
+                  <span class="w-2 h-2 rounded-full bg-terracotta mt-2 shrink-0"></span>
+                  <span><strong class="font-semibold">Psicólogo registrado</strong> no Conselho Regional — CRP 06/132526</span>
+                </li>
+                <li class="flex items-start gap-3 bg-linen/90 rounded-2xl p-4 border border-sandDark/70">
+                  <span class="w-2 h-2 rounded-full bg-terracotta mt-2 shrink-0"></span>
+                  <span><strong class="font-semibold">+10 anos de atuação clínica</strong> no atendimento psicanalítico a adolescentes e adultos</span>
+                </li>
+                <li class="flex items-start gap-3 bg-linen/90 rounded-2xl p-4 border border-sandDark/70">
+                  <span class="w-2 h-2 rounded-full bg-terracotta mt-2 shrink-0"></span>
+                  <span><strong class="font-semibold">Formação contínua em Psicanálise</strong>, supervisão e estudo permanente</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. GALERIA DO CONSULTÓRIO (7 FOTOS + LIGHTBOX) ==================== -->
+    <section id="consultorio" class="py-14 sm:py-24 lg:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 sm:mb-12 reveal visible">
           <div class="max-w-2xl">
             <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Espaço Físico</span>
             <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal mt-3 leading-tight">
@@ -764,10 +668,10 @@
         </div>
 
         <!-- Mosaico Responsivo com os 7 arquivos exatos da pasta fotos/ -->
-        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 sm:gap-5 reveal visible">
+        <div id="gallery-grid" class="grid grid-cols-2 lg:grid-cols-12 gap-3 sm:gap-5 reveal visible">
           <!-- Slot 0: fotos/01.jpg -->
-          <div data-img-slot="gallery-0" data-slot-index="0" data-loaded="true" data-filename="01.jpg" data-caption="Ambiente principal do consultório" class="gallery-slot lg:col-span-6 aspect-[16/11] relative rounded-3xl overflow-hidden bg-linen border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/01.jpg" data-export-src="fotos/01.jpg" alt="Consultório de Psicologia Fabio Meirelles Alves — Ambiente principal" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <div data-img-slot="gallery-0" data-slot-index="0" data-loaded="true" data-filename="01.jpg" data-caption="Ambiente principal do consultório" class="gallery-slot col-span-2 lg:col-span-6 aspect-[16/10] sm:aspect-[16/11] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/01.jpg" data-export-src="fotos/01.jpg" alt="Consultório de Psicologia Fabio Meirelles Alves — Ambiente principal" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-[#F4EFE7] via-[#ECE4D9] to-[#E2D7C7] relative hidden">
               <svg class="absolute inset-0 w-full h-full opacity-35 pointer-events-none" viewBox="0 0 600 400" fill="none" preserveAspectRatio="xMidYMid slice">
                 <rect x="28" y="28" width="544" height="344" rx="16" stroke="#1F3633" stroke-opacity="0.2" stroke-width="1"></rect>
@@ -788,8 +692,8 @@
           </div>
 
           <!-- Slot 1: fotos/02.jpg -->
-          <div data-img-slot="gallery-1" data-slot-index="1" data-loaded="true" data-filename="02.jpg" data-caption="Espaço de acolhimento" class="gallery-slot lg:col-span-3 aspect-[4/3] lg:aspect-auto relative rounded-3xl overflow-hidden bg-linen border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/02.jpg" data-export-src="fotos/02.jpg" alt="Consultório de Psicologia — Espaço de acolhimento" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <div data-img-slot="gallery-1" data-slot-index="1" data-loaded="true" data-filename="02.jpg" data-caption="Espaço de acolhimento" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] lg:aspect-auto relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/02.jpg" data-export-src="fotos/02.jpg" alt="Consultório de Psicologia — Espaço de acolhimento" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-tr from-[#EFE8DE] to-[#FAF7F2] relative hidden">
               <svg class="absolute inset-0 w-full h-full opacity-30 pointer-events-none" viewBox="0 0 300 400" fill="none" preserveAspectRatio="xMidYMid slice">
                 <circle cx="150" cy="180" r="85" stroke="#A67B5B" stroke-width="1" stroke-dasharray="4 4"></circle>
@@ -808,8 +712,8 @@
           </div>
 
           <!-- Slot 2: fotos/03.jpg -->
-          <div data-img-slot="gallery-2" data-slot-index="2" data-loaded="true" data-filename="03.jpg" data-caption="Conforto e privacidade" class="gallery-slot lg:col-span-3 aspect-[4/3] lg:aspect-auto relative rounded-3xl overflow-hidden bg-linen border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/03.jpg" data-export-src="fotos/03.jpg" alt="Consultório de Psicologia — Conforto e privacidade" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <div data-img-slot="gallery-2" data-slot-index="2" data-loaded="true" data-filename="03.jpg" data-caption="Conforto e privacidade" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] lg:aspect-auto relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/03.jpg" data-export-src="fotos/03.jpg" alt="Consultório de Psicologia — Conforto e privacidade" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-bl from-[#E9E0D4] to-[#F7F3ED] relative hidden">
               <svg class="absolute inset-0 w-full h-full opacity-30 pointer-events-none" viewBox="0 0 300 400" fill="none" preserveAspectRatio="xMidYMid slice">
                 <rect x="40" y="50" width="220" height="300" rx="110" stroke="#1F3633" stroke-opacity="0.25" stroke-width="1"></rect>
@@ -827,8 +731,8 @@
           </div>
 
           <!-- Slot 3: fotos/5.jpg -->
-          <div data-img-slot="gallery-3" data-slot-index="3" data-loaded="false" data-filename="5.jpg" data-caption="Sala de atendimento" class="gallery-slot lg:col-span-3 aspect-[4/3] relative rounded-3xl overflow-hidden bg-linen border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/5.jpg" data-export-src="fotos/5.jpg" alt="Consultório de Psicologia — Sala de atendimento" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <div data-img-slot="gallery-3" data-slot-index="3" data-loaded="true" data-filename="5.jpg" data-caption="Sala de atendimento" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/5.jpg" data-export-src="fotos/5.jpg" alt="Consultório de Psicologia — Sala de atendimento" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-br from-[#F3EDE5] to-[#E6DDD0] relative hidden">
               <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 300 225" fill="none">
                 <path d="M25 180 Q150 90 275 180" stroke="#A67B5B" stroke-width="1.2"></path>
@@ -840,15 +744,15 @@
                 
               </div>
             </div>
-            <div class="gallery-caption hidden absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
+            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
               <span class="text-xs font-medium">Sala de atendimento</span>
             </div>
             
           </div>
 
           <!-- Slot 4: fotos/6.jpg -->
-          <div data-img-slot="gallery-4" data-slot-index="4" data-loaded="true" data-filename="6.jpg" data-caption="Detalhes do ambiente" class="gallery-slot lg:col-span-3 aspect-[4/3] relative rounded-3xl overflow-hidden bg-linen border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/6.jpg" data-export-src="fotos/6.jpg" alt="Consultório de Psicologia — Detalhes do ambiente" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <div data-img-slot="gallery-4" data-slot-index="4" data-loaded="true" data-filename="6.jpg" data-caption="Detalhes do ambiente" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/6.jpg" data-export-src="fotos/6.jpg" alt="Consultório de Psicologia — Detalhes do ambiente" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-tr from-[#EBE3D8] to-[#FAF7F2] relative hidden">
               <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 300 225" fill="none">
                 <circle cx="150" cy="112" r="60" stroke="#1F3633" stroke-opacity="0.3" stroke-width="1"></circle>
@@ -867,8 +771,8 @@
           </div>
 
           <!-- Slot 5: fotos/7.jpg -->
-          <div data-img-slot="gallery-5" data-slot-index="5" data-loaded="true" data-filename="7.jpg" data-caption="Iluminação e serenidade" class="gallery-slot lg:col-span-3 aspect-[4/3] relative rounded-3xl overflow-hidden bg-linen border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/7.jpg" data-export-src="fotos/7.jpg" alt="Consultório de Psicologia — Iluminação e serenidade" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <div data-img-slot="gallery-5" data-slot-index="5" data-loaded="true" data-filename="7.jpg" data-caption="Iluminação e serenidade" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/7.jpg" data-export-src="fotos/7.jpg" alt="Consultório de Psicologia — Iluminação e serenidade" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-bl from-[#F6F1EA] to-[#E7DDD0] relative hidden">
               <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 300 225" fill="none">
                 <line x1="60" y1="30" x2="60" y2="195" stroke="#1F3633" stroke-opacity="0.25"></line>
@@ -888,8 +792,8 @@
           </div>
 
           <!-- Slot 6: fotos/8.jpg -->
-          <div data-img-slot="gallery-6" data-slot-index="6" data-loaded="true" data-filename="8.jpg" data-caption="Espaço reservado" class="gallery-slot lg:col-span-3 aspect-[4/3] relative rounded-3xl overflow-hidden bg-linen border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/8.jpg" data-export-src="fotos/8.jpg" alt="Consultório de Psicologia — Espaço reservado" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <div data-img-slot="gallery-6" data-slot-index="6" data-loaded="true" data-filename="8.jpg" data-caption="Espaço reservado" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/8.jpg" data-export-src="fotos/8.jpg" alt="Consultório de Psicologia — Espaço reservado" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-tl from-[#EFE7DC] to-[#FAF8F5] relative hidden">
               <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 300 225" fill="none">
                 <rect x="45" y="30" width="210" height="165" rx="82" stroke="#A67B5B" stroke-width="1"></rect>
@@ -909,10 +813,230 @@
       </div>
     </section>
 
-    <!-- ==================== 8. TEXTOS E REFLEXÕES (BLOG INTEGRADO) ==================== -->
-    <section id="textos" class="py-20 sm:py-28">
+    <!-- ==================== 7. QUANDO BUSCAR ANÁLISE OU PSICOTERAPIA? ==================== -->
+    <section id="clinica" class="py-14 sm:py-24 lg:py-28 bg-sand/75 border-y border-sandDark/80">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal visible">
+        <div class="max-w-3xl mx-auto text-center mb-9 sm:mb-16 reveal visible">
+          <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Escuta Clínica</span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal mt-3 leading-tight">
+            Quando buscar análise ou psicoterapia?
+          </h2>
+          <p class="text-base sm:text-lg text-warmgray mt-5 leading-relaxed">
+            A procura por um psicanalista raramente nasce de uma fórmula pronta. Muitas vezes começa quando um mal-estar insiste, uma escolha paralisa ou surge a necessidade de falar livremente em um espaço sem julgamentos.
+          </p>
+        </div>
+
+        <!-- 6 Cards Elegantes -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-7">
+          <!-- Card 1 -->
+          <article class="reveal group bg-white/85 hover:bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-sandDark/80 hover:border-terracotta/45 shadow-soft hover:shadow-editorial transition-all duration-300 visible">
+            <div class="flex items-center gap-3.5 sm:block mb-2.5 sm:mb-0">
+              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl shrink-0 bg-sand flex items-center justify-center text-moss group-hover:bg-moss group-hover:text-linen transition-colors duration-300 sm:mb-6">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 12h2.25l2.25-6 3.75 12 2.25-6h6"></path>
+              </svg>
+            </div>
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold text-charcoal sm:mb-3 leading-snug">Ansiedade e angústia</h3>
+            </div>
+            <p class="text-sm sm:text-[15px] text-warmgray leading-relaxed">
+              Estado constante de alerta, inquietação difusa, aperto no peito ou pensamentos acelerados que sinalizam conflitos ainda sem lugar na palavra.
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="reveal group bg-white/85 hover:bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-sandDark/80 hover:border-terracotta/45 shadow-soft hover:shadow-editorial transition-all duration-300 visible">
+            <div class="flex items-center gap-3.5 sm:block mb-2.5 sm:mb-0">
+              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl shrink-0 bg-sand flex items-center justify-center text-moss group-hover:bg-moss group-hover:text-linen transition-colors duration-300 sm:mb-6">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"></path>
+              </svg>
+            </div>
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold text-charcoal sm:mb-3 leading-snug">Impasses nos relacionamentos</h3>
+            </div>
+            <p class="text-sm sm:text-[15px] text-warmgray leading-relaxed">
+              Dificuldades afetivas, conjugais ou familiares, conflitos ao estabelecer limites e sensação de desencontro nos vínculos mais importantes.
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="reveal group bg-white/85 hover:bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-sandDark/80 hover:border-terracotta/45 shadow-soft hover:shadow-editorial transition-all duration-300 visible">
+            <div class="flex items-center gap-3.5 sm:block mb-2.5 sm:mb-0">
+              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl shrink-0 bg-sand flex items-center justify-center text-moss group-hover:bg-moss group-hover:text-linen transition-colors duration-300 sm:mb-6">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18c-3.5 3.5-6 7-6 10.5a6 6 0 0012 0C18 10 15.5 6.5 12 3z"></path>
+              </svg>
+            </div>
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold text-charcoal sm:mb-3 leading-snug">Luto e transições de vida</h3>
+            </div>
+            <p class="text-sm sm:text-[15px] text-warmgray leading-relaxed">
+              Elaboração de perdas significativas, separações, mudanças de cidade ou país, parentalidade e travessias que exigem tempo e elaboração.
+            </p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="reveal group bg-white/85 hover:bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-sandDark/80 hover:border-terracotta/45 shadow-soft hover:shadow-editorial transition-all duration-300 visible">
+            <div class="flex items-center gap-3.5 sm:block mb-2.5 sm:mb-0">
+              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl shrink-0 bg-sand flex items-center justify-center text-moss group-hover:bg-moss group-hover:text-linen transition-colors duration-300 sm:mb-6">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"></path>
+              </svg>
+            </div>
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold text-charcoal sm:mb-3 leading-snug">Esgotamento emocional e trabalho</h3>
+            </div>
+            <p class="text-sm sm:text-[15px] text-warmgray leading-relaxed">
+              Cansaço persistente, autocobrança excessiva, perda de sentido na rotina profissional e dificuldade de sustentar o ritmo imposto pelo cotidiano.
+            </p>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="reveal group bg-white/85 hover:bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-sandDark/80 hover:border-terracotta/45 shadow-soft hover:shadow-editorial transition-all duration-300 visible">
+            <div class="flex items-center gap-3.5 sm:block mb-2.5 sm:mb-0">
+              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl shrink-0 bg-sand flex items-center justify-center text-moss group-hover:bg-moss group-hover:text-linen transition-colors duration-300 sm:mb-6">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"></path>
+              </svg>
+            </div>
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold text-charcoal sm:mb-3 leading-snug">Repetições que geram sofrimento</h3>
+            </div>
+            <p class="text-sm sm:text-[15px] text-warmgray leading-relaxed">
+              A percepção de reviver histórias, escolhas ou impasses muito parecidos, mesmo quando racionalmente você deseja fazer diferente.
+            </p>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="reveal group bg-white/85 hover:bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-sandDark/80 hover:border-terracotta/45 shadow-soft hover:shadow-editorial transition-all duration-300 visible">
+            <div class="flex items-center gap-3.5 sm:block mb-2.5 sm:mb-0">
+              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl shrink-0 bg-sand flex items-center justify-center text-moss group-hover:bg-moss group-hover:text-linen transition-colors duration-300 sm:mb-6">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"></path>
+              </svg>
+            </div>
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold text-charcoal sm:mb-3 leading-snug">Desejo de autoconhecimento</h3>
+            </div>
+            <p class="text-sm sm:text-[15px] text-warmgray leading-relaxed">
+              A busca por compreender melhor a própria história, questionar certezas cristalizadas e abrir espaço para escolhas mais autênticas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. PERGUNTAS FREQUENTES (FAQ) ==================== -->
+    <section id="duvidas" class="py-14 sm:py-24 lg:py-28">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10 sm:mb-14 reveal visible">
+          <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Esclarecimentos</span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal mt-3 leading-tight">
+            Perguntas Frequentes
+          </h2>
+          <p class="text-base text-warmgray mt-4">
+            Informações práticas sobre o início da análise, sessões, reembolso e sigilo profissional.
+          </p>
+        </div>
+
+        <div class="space-y-4 reveal visible" id="faq-list">
+          <!-- FAQ 1 -->
+          <div class="accordion-item bg-white rounded-2xl border border-sandDark/90 shadow-soft overflow-hidden" data-open="true">
+            <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-6 text-left focus:outline-none hover:bg-sand/40 transition-colors" aria-expanded="true">
+              <span class="font-serif text-xl sm:text-2xl font-medium text-charcoal">
+                Como agendar a primeira entrevista?
+              </span>
+              <span class="accordion-icon w-8 h-8 rounded-full bg-sand text-moss flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+              </span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 text-sm sm:text-base text-warmgray leading-relaxed border-t border-sandDark/50 pt-4">
+                  Basta enviar uma mensagem pelo WhatsApp ou preencher o formulário de contato abaixo indicando sua preferência por atendimento presencial (em Ribeirão Preto) ou online. Retornarei pessoalmente com as opções de horários disponíveis para agendarmos nossa primeira entrevista preliminar.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="accordion-item bg-white rounded-2xl border border-sandDark/90 shadow-soft overflow-hidden" data-open="false">
+            <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-6 text-left focus:outline-none hover:bg-sand/40 transition-colors" aria-expanded="false">
+              <span class="font-serif text-xl sm:text-2xl font-medium text-charcoal">
+                Qual a duração das sessões e a frequência?
+              </span>
+              <span class="accordion-icon w-8 h-8 rounded-full bg-sand text-moss flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+              </span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 text-sm sm:text-base text-warmgray leading-relaxed border-t border-sandDark/50 pt-4">
+                  As sessões costumam acontecer em frequência semanal (ou conforme combinado clinicamente nas entrevistas preliminares), com duração em torno de 50 minutos. Tudo é acordado de forma clara e singular, respeitando as possibilidades e a demanda de cada pessoa.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="accordion-item bg-white rounded-2xl border border-sandDark/90 shadow-soft overflow-hidden" data-open="false">
+            <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-6 text-left focus:outline-none hover:bg-sand/40 transition-colors" aria-expanded="false">
+              <span class="font-serif text-xl sm:text-2xl font-medium text-charcoal">
+                Atende por convênio ou fornece recibo para reembolso?
+              </span>
+              <span class="accordion-icon w-8 h-8 rounded-full bg-sand text-moss flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+              </span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 text-sm sm:text-base text-warmgray leading-relaxed border-t border-sandDark/50 pt-4">
+                  Atendo exclusivamente na modalidade particular. Emito recibo oficial com registro profissional (CRP 06/132526), que pode ser utilizado para declaração no Imposto de Renda e para solicitar reembolso junto ao seu plano de saúde, conforme as regras do seu contrato.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="accordion-item bg-white rounded-2xl border border-sandDark/90 shadow-soft overflow-hidden" data-open="false">
+            <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-6 text-left focus:outline-none hover:bg-sand/40 transition-colors" aria-expanded="false">
+              <span class="font-serif text-xl sm:text-2xl font-medium text-charcoal">
+                Como funciona o atendimento online?
+              </span>
+              <span class="accordion-icon w-8 h-8 rounded-full bg-sand text-moss flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+              </span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 text-sm sm:text-base text-warmgray leading-relaxed border-t border-sandDark/50 pt-4">
+                  As sessões online acontecem por videochamada em plataforma segura e criptografada, sendo regulamentadas pelo Conselho Federal de Psicologia. Para garantir conforto e sigilo, recomenda-se estar em um ambiente reservado e com conexão estável à internet.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="accordion-item bg-white rounded-2xl border border-sandDark/90 shadow-soft overflow-hidden" data-open="false">
+            <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-6 text-left focus:outline-none hover:bg-sand/40 transition-colors" aria-expanded="false">
+              <span class="font-serif text-xl sm:text-2xl font-medium text-charcoal">
+                Os atendimentos são sigilosos?
+              </span>
+              <span class="accordion-icon w-8 h-8 rounded-full bg-sand text-moss flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+              </span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 text-sm sm:text-base text-warmgray leading-relaxed border-t border-sandDark/50 pt-4">
+                  Sim, absolutamente. O sigilo profissional é um pilar inegociável da psicologia e da psicanálise, assegurado pelo Código de Ética Profissional do Psicólogo (CFP) tanto nos encontros presenciais quanto nos atendimentos online e no contato inicial.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. TEXTOS E REFLEXÕES (BLOG INTEGRADO) ==================== -->
+    <section id="textos" class="py-14 sm:py-24 lg:py-28 bg-sand/75 border-y border-sandDark/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-14 reveal visible">
           <div class="max-w-2xl">
             <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Escrita &amp; Clínica</span>
             <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal mt-3 leading-tight">
@@ -994,120 +1118,8 @@
       </div>
     </section>
 
-    <!-- ==================== 9. PERGUNTAS FREQUENTES (FAQ) ==================== -->
-    <section id="duvidas" class="py-20 sm:py-28 bg-sand/75 border-y border-sandDark/80">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-14 reveal visible">
-          <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Esclarecimentos</span>
-          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal mt-3 leading-tight">
-            Perguntas Frequentes
-          </h2>
-          <p class="text-base text-warmgray mt-4">
-            Informações práticas sobre o início da análise, sessões, reembolso e sigilo profissional.
-          </p>
-        </div>
-
-        <div class="space-y-4 reveal visible" id="faq-list">
-          <!-- FAQ 1 -->
-          <div class="accordion-item bg-linen rounded-2xl border border-sandDark/90 shadow-soft overflow-hidden" data-open="true">
-            <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-6 text-left focus:outline-none hover:bg-sand/40 transition-colors" aria-expanded="true">
-              <span class="font-serif text-xl sm:text-2xl font-medium text-charcoal">
-                Como agendar a primeira entrevista?
-              </span>
-              <span class="accordion-icon w-8 h-8 rounded-full bg-sand text-moss flex items-center justify-center shrink-0">
-                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
-              </span>
-            </button>
-            <div class="accordion-content">
-              <div class="accordion-inner">
-                <div class="px-6 pb-6 text-sm sm:text-base text-warmgray leading-relaxed border-t border-sandDark/50 pt-4">
-                  Basta enviar uma mensagem pelo WhatsApp ou preencher o formulário de contato abaixo indicando sua preferência por atendimento presencial (em Ribeirão Preto) ou online. Retornarei pessoalmente com as opções de horários disponíveis para agendarmos nossa primeira entrevista preliminar.
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- FAQ 2 -->
-          <div class="accordion-item bg-linen rounded-2xl border border-sandDark/90 shadow-soft overflow-hidden" data-open="false">
-            <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-6 text-left focus:outline-none hover:bg-sand/40 transition-colors" aria-expanded="false">
-              <span class="font-serif text-xl sm:text-2xl font-medium text-charcoal">
-                Qual a duração das sessões e a frequência?
-              </span>
-              <span class="accordion-icon w-8 h-8 rounded-full bg-sand text-moss flex items-center justify-center shrink-0">
-                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
-              </span>
-            </button>
-            <div class="accordion-content">
-              <div class="accordion-inner">
-                <div class="px-6 pb-6 text-sm sm:text-base text-warmgray leading-relaxed border-t border-sandDark/50 pt-4">
-                  As sessões costumam acontecer em frequência semanal (ou conforme combinado clinicamente nas entrevistas preliminares), com duração em torno de 50 minutos. Tudo é acordado de forma clara e singular, respeitando as possibilidades e a demanda de cada pessoa.
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- FAQ 3 -->
-          <div class="accordion-item bg-linen rounded-2xl border border-sandDark/90 shadow-soft overflow-hidden" data-open="false">
-            <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-6 text-left focus:outline-none hover:bg-sand/40 transition-colors" aria-expanded="false">
-              <span class="font-serif text-xl sm:text-2xl font-medium text-charcoal">
-                Atende por convênio ou fornece recibo para reembolso?
-              </span>
-              <span class="accordion-icon w-8 h-8 rounded-full bg-sand text-moss flex items-center justify-center shrink-0">
-                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
-              </span>
-            </button>
-            <div class="accordion-content">
-              <div class="accordion-inner">
-                <div class="px-6 pb-6 text-sm sm:text-base text-warmgray leading-relaxed border-t border-sandDark/50 pt-4">
-                  Atendo exclusivamente na modalidade particular. Emito recibo oficial com registro profissional (CRP 06/132526), que pode ser utilizado para declaração no Imposto de Renda e para solicitar reembolso junto ao seu plano de saúde, conforme as regras do seu contrato.
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- FAQ 4 -->
-          <div class="accordion-item bg-linen rounded-2xl border border-sandDark/90 shadow-soft overflow-hidden" data-open="false">
-            <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-6 text-left focus:outline-none hover:bg-sand/40 transition-colors" aria-expanded="false">
-              <span class="font-serif text-xl sm:text-2xl font-medium text-charcoal">
-                Como funciona o atendimento online?
-              </span>
-              <span class="accordion-icon w-8 h-8 rounded-full bg-sand text-moss flex items-center justify-center shrink-0">
-                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
-              </span>
-            </button>
-            <div class="accordion-content">
-              <div class="accordion-inner">
-                <div class="px-6 pb-6 text-sm sm:text-base text-warmgray leading-relaxed border-t border-sandDark/50 pt-4">
-                  As sessões online acontecem por videochamada em plataforma segura e criptografada, sendo regulamentadas pelo Conselho Federal de Psicologia. Para garantir conforto e sigilo, recomenda-se estar em um ambiente reservado e com conexão estável à internet.
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- FAQ 5 -->
-          <div class="accordion-item bg-linen rounded-2xl border border-sandDark/90 shadow-soft overflow-hidden" data-open="false">
-            <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-6 text-left focus:outline-none hover:bg-sand/40 transition-colors" aria-expanded="false">
-              <span class="font-serif text-xl sm:text-2xl font-medium text-charcoal">
-                Os atendimentos são sigilosos?
-              </span>
-              <span class="accordion-icon w-8 h-8 rounded-full bg-sand text-moss flex items-center justify-center shrink-0">
-                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
-              </span>
-            </button>
-            <div class="accordion-content">
-              <div class="accordion-inner">
-                <div class="px-6 pb-6 text-sm sm:text-base text-warmgray leading-relaxed border-t border-sandDark/50 pt-4">
-                  Sim, absolutamente. O sigilo profissional é um pilar inegociável da psicologia e da psicanálise, assegurado pelo Código de Ética Profissional do Psicólogo (CFP) tanto nos encontros presenciais quanto nos atendimentos online e no contato inicial.
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ==================== 10. CONTATO & LOCALIZAÇÃO ==================== -->
-    <section id="contato" class="py-20 sm:py-28">
+    <section id="contato" class="py-14 sm:py-24 lg:py-28">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start reveal visible">
           <!-- Coluna Esquerda: Informações Diretas e Localização -->
@@ -1279,11 +1291,11 @@
         <div class="md:col-span-3 space-y-2.5 text-sm">
           <p class="text-xs uppercase tracking-[0.16em] text-linen/50 font-semibold mb-3">Navegação</p>
           <ul class="space-y-2 text-linen/75">
-            <li><a href="#sobre" class="hover:text-linen transition-colors">Sobre</a></li>
             <li><a href="#atendimento" class="hover:text-linen transition-colors">Atendimento</a></li>
+            <li><a href="#sobre" class="hover:text-linen transition-colors">Sobre</a></li>
             <li><a href="#consultorio" class="hover:text-linen transition-colors">Consultório</a></li>
-            <li><a href="#textos" class="hover:text-linen transition-colors">Textos e Reflexões</a></li>
             <li><a href="#duvidas" class="hover:text-linen transition-colors">Dúvidas</a></li>
+            <li><a href="#textos" class="hover:text-linen transition-colors">Textos e Reflexões</a></li>
           </ul>
         </div>
 
@@ -1311,11 +1323,11 @@
   </footer>
 
   <!-- ==================== BOTÃO FLUTUANTE WHATSAPP ==================== -->
-  <a href="https://wa.me/5516992128927?text=Ol%C3%A1%2C%20Fabio.%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20sobre%20disponibilidade%20para%20uma%20primeira%20conversa." data-whatsapp-link="" data-track-source="floating_whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Agendar conversa pelo WhatsApp" title="Conversar no WhatsApp" class="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2.5 bg-moss hover:bg-mossDark text-linen px-4 py-3.5 rounded-full shadow-editorial border border-white/15 transition-all duration-300 hover:-translate-y-1">
+  <a href="https://wa.me/5516992128927?text=Ol%C3%A1%2C%20Fabio.%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20sobre%20disponibilidade%20para%20uma%20primeira%20conversa." data-whatsapp-link="" data-track-source="floating_whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Agendar conversa pelo WhatsApp" title="Conversar no WhatsApp" class="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2 bg-moss hover:bg-mossDark text-linen px-4 py-3 sm:py-3.5 rounded-full shadow-editorial border border-white/15 transition-all duration-300 hover:-translate-y-1">
     <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
       <path d="M12.031 2c-5.516 0-9.998 4.482-9.998 9.998 0 1.763.461 3.485 1.335 5.002L2 22l5.134-1.347a9.954 9.954 0 004.897 1.281h.004c5.515 0 9.997-4.482 9.997-9.998 0-2.671-1.04-5.182-2.929-7.07A9.935 9.935 0 0012.031 2zm5.828 14.213c-.246.693-1.434 1.326-1.996 1.409-.513.076-1.179.108-1.903-.122-.438-.139-1.002-.326-1.724-.638-3.033-1.31-5.014-4.37-5.166-4.573-.151-.202-1.233-1.641-1.233-3.131 0-1.49.78-2.223 1.057-2.526.277-.303.604-.379.806-.379.201 0 .403.002.579.01.186.009.435-.071.681.52.252.606.856 2.094.931 2.246.076.151.126.328.025.53-.101.202-.151.328-.302.505-.151.177-.318.395-.454.53-.151.151-.309.316-.133.619.177.303.785 1.295 1.685 2.098 1.157 1.032 2.133 1.352 2.435 1.503.303.151.479.126.655-.076.177-.202.756-.883.957-1.186.202-.303.403-.253.681-.151.277.101 1.764.832 2.066.984.303.151.504.227.579.354.076.126.076.732-.17 1.425z"></path>
     </svg>
-    <span class="hidden sm:inline text-xs font-medium tracking-wide pr-1">WhatsApp</span>
+    <span class="text-xs font-medium tracking-wide pr-0.5">WhatsApp</span>
   </a>
 
   <!-- ==================== MODAL EDITORIAL DE LEITURA DE ARTIGO ==================== -->
