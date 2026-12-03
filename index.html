@@ -560,11 +560,11 @@
     <section id="sobre" class="py-14 sm:py-24 lg:py-28 bg-sand border-y border-sandDark/80">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-9 lg:gap-16 items-center">
-          <!-- Coluna Esquerda: Foto de Retrato 2 -->
+          <!-- Coluna Esquerda: Detalhe do Consultório e Livros de Psicanálise (fotos/8.jpg) -->
           <div class="order-2 lg:order-1 lg:col-span-5 reveal visible">
             <div class="relative max-w-md mx-auto lg:max-w-none">
-              <div id="slot-about" data-img-slot="about" data-loaded="true" class="group relative aspect-[4/3.5] sm:aspect-[3/4] w-full rounded-[1.75rem] overflow-hidden bg-linen shadow-editorial border border-sandDark">
-                <img id="img-about" src="fotos/retrato-2.jpg" data-export-src="fotos/retrato-2.jpg" alt="Fabio Meirelles Alves — Psicólogo e Psicanalista" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="w-full h-full object-cover object-[center_30%] transition-transform duration-700 group-hover:scale-[1.02]">
+              <div id="slot-about" data-img-slot="about" data-loaded="true" class="group relative aspect-[4/4.5] sm:aspect-[3/4] w-full rounded-[1.75rem] overflow-hidden bg-linen shadow-editorial border border-sandDark">
+                <img id="img-about" src="fotos/8.jpg" data-export-src="fotos/8.jpg" alt="Consultório de Fabio Meirelles Alves — Livros de psicanálise e espaço de atendimento" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]">
 
                 <!-- Placeholder editorial -->
                 <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-b from-[#FAF8F5] to-[#E9DFD3] relative hidden">
@@ -581,20 +581,16 @@
                       </svg>
                     </div>
                     <span class="text-[11px] uppercase tracking-[0.18em] text-terracotta font-semibold mb-2">
-                      fotos/retrato-2.jpg
+                      fotos/8.jpg
                     </span>
                     <p class="font-serif text-2xl text-moss font-medium leading-snug mb-2">
-                      Foto de Retrato 2
+                      Detalhes do consultório
                     </p>
                     <p class="text-xs text-warmgray leading-relaxed mb-6">
-                      Segunda foto pessoal (ex.: segunda foto no sofá).
+                      Livros de psicanálise e ambiente de atendimento.
                     </p>
-                    
                   </div>
                 </div>
-
-                <!-- Overlay troca no preview -->
-                
               </div>
             </div>
           </div>
@@ -650,7 +646,7 @@
       </div>
     </section>
 
-    <!-- ==================== 6. GALERIA DO CONSULTÓRIO (7 FOTOS + LIGHTBOX) ==================== -->
+    <!-- ==================== 6. GALERIA DO CONSULTÓRIO (6 FOTOS + LIGHTBOX) ==================== -->
     <section id="consultorio" class="py-14 sm:py-24 lg:py-28">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 sm:mb-12 reveal visible">
@@ -663,15 +659,13 @@
               Conheça o meu consultório no Jardim América, em Ribeirão Preto: um ambiente acolhedor, sereno e reservado, pensado para que você se sinta à vontade desde a chegada.
             </p>
           </div>
-
-          
         </div>
 
-        <!-- Mosaico Responsivo com os 7 arquivos exatos da pasta fotos/ -->
+        <!-- Mosaico Responsivo equilibrado com 6 fotos da pasta fotos/ (sem repetir fotos/8.jpg) -->
         <div id="gallery-grid" class="grid grid-cols-2 lg:grid-cols-12 gap-3 sm:gap-5 reveal visible">
-          <!-- Slot 0: fotos/01.jpg -->
-          <div data-img-slot="gallery-0" data-slot-index="0" data-loaded="true" data-filename="01.jpg" data-caption="Ambiente principal do consultório" class="gallery-slot col-span-2 lg:col-span-6 aspect-[16/10] sm:aspect-[16/11] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/01.jpg" data-export-src="fotos/01.jpg" alt="Consultório de Psicologia Fabio Meirelles Alves — Ambiente principal" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <!-- Slot 0: fotos/7.jpg (Foto principal em destaque no desktop) -->
+          <div data-img-slot="gallery-0" data-slot-index="0" data-loaded="true" data-filename="7.jpg" data-caption="Ambiente principal do consultório" class="gallery-slot col-span-1 lg:col-span-6 aspect-[4/3] lg:aspect-[16/11] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/7.jpg" data-export-src="fotos/7.jpg" alt="Consultório de Psicologia Fabio Meirelles Alves — Ambiente principal" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_62%] transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-[#F4EFE7] via-[#ECE4D9] to-[#E2D7C7] relative hidden">
               <svg class="absolute inset-0 w-full h-full opacity-35 pointer-events-none" viewBox="0 0 600 400" fill="none" preserveAspectRatio="xMidYMid slice">
                 <rect x="28" y="28" width="544" height="344" rx="16" stroke="#1F3633" stroke-opacity="0.2" stroke-width="1"></rect>
@@ -679,80 +673,36 @@
                 <circle cx="445" cy="115" r="34" stroke="#1F3633" stroke-opacity="0.25" stroke-width="1"></circle>
               </svg>
               <div class="relative z-10 flex flex-col items-center">
-                <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1.5">fotos/01.jpg</span>
+                <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1.5">fotos/7.jpg</span>
                 <p class="font-serif text-xl sm:text-2xl text-moss font-medium mb-4">Ambiente principal</p>
-                
               </div>
             </div>
-            <div class="gallery-caption absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen flex items-end justify-between">
+            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen flex items-end justify-between">
               <span class="text-xs font-medium">Ambiente principal</span>
-              <span class="text-[11px] opacity-80">Ampliar</span>
+              <span class="hidden sm:inline text-[11px] opacity-80">Ampliar</span>
             </div>
-            
           </div>
 
-          <!-- Slot 1: fotos/02.jpg -->
-          <div data-img-slot="gallery-1" data-slot-index="1" data-loaded="true" data-filename="02.jpg" data-caption="Espaço de acolhimento" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] lg:aspect-auto relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/02.jpg" data-export-src="fotos/02.jpg" alt="Consultório de Psicologia — Espaço de acolhimento" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-            <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-tr from-[#EFE8DE] to-[#FAF7F2] relative hidden">
-              <svg class="absolute inset-0 w-full h-full opacity-30 pointer-events-none" viewBox="0 0 300 400" fill="none" preserveAspectRatio="xMidYMid slice">
-                <circle cx="150" cy="180" r="85" stroke="#A67B5B" stroke-width="1" stroke-dasharray="4 4"></circle>
-                <line x1="40" y1="320" x2="260" y2="320" stroke="#1F3633" stroke-opacity="0.3" stroke-width="1"></line>
-              </svg>
-              <div class="relative z-10 flex flex-col items-center">
-                <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/02.jpg</span>
-                <p class="font-serif text-xl text-moss font-medium mb-3.5">Espaço de acolhimento</p>
-                
-              </div>
-            </div>
-            <div class="gallery-caption absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
-              <span class="text-xs font-medium">Espaço de acolhimento</span>
-            </div>
-            
-          </div>
-
-          <!-- Slot 2: fotos/03.jpg -->
-          <div data-img-slot="gallery-2" data-slot-index="2" data-loaded="true" data-filename="03.jpg" data-caption="Conforto e privacidade" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] lg:aspect-auto relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/03.jpg" data-export-src="fotos/03.jpg" alt="Consultório de Psicologia — Conforto e privacidade" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <!-- Slot 1: fotos/03.jpg -->
+          <div data-img-slot="gallery-1" data-slot-index="1" data-loaded="true" data-filename="03.jpg" data-caption="Conforto e acolhimento" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] lg:aspect-auto relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/03.jpg" data-export-src="fotos/03.jpg" alt="Consultório de Psicologia — Conforto e acolhimento" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_72%] transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-bl from-[#E9E0D4] to-[#F7F3ED] relative hidden">
               <svg class="absolute inset-0 w-full h-full opacity-30 pointer-events-none" viewBox="0 0 300 400" fill="none" preserveAspectRatio="xMidYMid slice">
                 <rect x="40" y="50" width="220" height="300" rx="110" stroke="#1F3633" stroke-opacity="0.25" stroke-width="1"></rect>
               </svg>
               <div class="relative z-10 flex flex-col items-center">
                 <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/03.jpg</span>
-                <p class="font-serif text-xl text-moss font-medium mb-3.5">Conforto e privacidade</p>
-                
-              </div>
-            </div>
-            <div class="gallery-caption absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
-              <span class="text-xs font-medium">Conforto e privacidade</span>
-            </div>
-            
-          </div>
-
-          <!-- Slot 3: fotos/5.jpg -->
-          <div data-img-slot="gallery-3" data-slot-index="3" data-loaded="true" data-filename="5.jpg" data-caption="Sala de atendimento" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/5.jpg" data-export-src="fotos/5.jpg" alt="Consultório de Psicologia — Sala de atendimento" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-            <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-br from-[#F3EDE5] to-[#E6DDD0] relative hidden">
-              <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 300 225" fill="none">
-                <path d="M25 180 Q150 90 275 180" stroke="#A67B5B" stroke-width="1.2"></path>
-                <rect x="20" y="20" width="260" height="185" rx="12" stroke="#1F3633" stroke-opacity="0.25"></rect>
-              </svg>
-              <div class="relative z-10 flex flex-col items-center">
-                <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/5.jpg</span>
-                <p class="font-serif text-lg text-moss font-medium mb-3">Sala de atendimento</p>
-                
+                <p class="font-serif text-xl text-moss font-medium mb-3.5">Conforto e acolhimento</p>
               </div>
             </div>
             <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
-              <span class="text-xs font-medium">Sala de atendimento</span>
+              <span class="text-xs font-medium">Conforto e acolhimento</span>
             </div>
-            
           </div>
 
-          <!-- Slot 4: fotos/6.jpg -->
-          <div data-img-slot="gallery-4" data-slot-index="4" data-loaded="true" data-filename="6.jpg" data-caption="Detalhes do ambiente" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/6.jpg" data-export-src="fotos/6.jpg" alt="Consultório de Psicologia — Detalhes do ambiente" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <!-- Slot 2: fotos/6.jpg -->
+          <div data-img-slot="gallery-2" data-slot-index="2" data-loaded="true" data-filename="6.jpg" data-caption="Sala de atendimento e biblioteca" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] lg:aspect-auto relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/6.jpg" data-export-src="fotos/6.jpg" alt="Consultório de Psicologia — Sala de atendimento e biblioteca" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_62%] transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-tr from-[#EBE3D8] to-[#FAF7F2] relative hidden">
               <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 300 225" fill="none">
                 <circle cx="150" cy="112" r="60" stroke="#1F3633" stroke-opacity="0.3" stroke-width="1"></circle>
@@ -760,19 +710,53 @@
               </svg>
               <div class="relative z-10 flex flex-col items-center">
                 <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/6.jpg</span>
-                <p class="font-serif text-lg text-moss font-medium mb-3">Detalhes do ambiente</p>
-                
+                <p class="font-serif text-lg text-moss font-medium mb-3">Sala e biblioteca</p>
               </div>
             </div>
-            <div class="gallery-caption absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
-              <span class="text-xs font-medium">Detalhes do ambiente</span>
+            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
+              <span class="text-xs font-medium">Sala e biblioteca</span>
             </div>
-            
           </div>
 
-          <!-- Slot 5: fotos/7.jpg -->
-          <div data-img-slot="gallery-5" data-slot-index="5" data-loaded="true" data-filename="7.jpg" data-caption="Iluminação e serenidade" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/7.jpg" data-export-src="fotos/7.jpg" alt="Consultório de Psicologia — Iluminação e serenidade" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <!-- Slot 3: fotos/5.jpg -->
+          <div data-img-slot="gallery-3" data-slot-index="3" data-loaded="true" data-filename="5.jpg" data-caption="Espaço reservado e silencioso" class="gallery-slot col-span-1 lg:col-span-4 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/5.jpg" data-export-src="fotos/5.jpg" alt="Consultório de Psicologia — Espaço reservado e silencioso" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_65%] transition-transform duration-700 group-hover:scale-105">
+            <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-br from-[#F3EDE5] to-[#E6DDD0] relative hidden">
+              <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 300 225" fill="none">
+                <path d="M25 180 Q150 90 275 180" stroke="#A67B5B" stroke-width="1.2"></path>
+                <rect x="20" y="20" width="260" height="185" rx="12" stroke="#1F3633" stroke-opacity="0.25"></rect>
+              </svg>
+              <div class="relative z-10 flex flex-col items-center">
+                <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/5.jpg</span>
+                <p class="font-serif text-lg text-moss font-medium mb-3">Espaço reservado</p>
+              </div>
+            </div>
+            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
+              <span class="text-xs font-medium">Espaço reservado</span>
+            </div>
+          </div>
+
+          <!-- Slot 4: fotos/02.jpg -->
+          <div data-img-slot="gallery-4" data-slot-index="4" data-loaded="true" data-filename="02.jpg" data-caption="Sala de espera" class="gallery-slot col-span-1 lg:col-span-4 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/02.jpg" data-export-src="fotos/02.jpg" alt="Consultório de Psicologia — Sala de espera" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_58%] transition-transform duration-700 group-hover:scale-105">
+            <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-tr from-[#EFE8DE] to-[#FAF7F2] relative hidden">
+              <svg class="absolute inset-0 w-full h-full opacity-30 pointer-events-none" viewBox="0 0 300 400" fill="none" preserveAspectRatio="xMidYMid slice">
+                <circle cx="150" cy="180" r="85" stroke="#A67B5B" stroke-width="1" stroke-dasharray="4 4"></circle>
+                <line x1="40" y1="320" x2="260" y2="320" stroke="#1F3633" stroke-opacity="0.3" stroke-width="1"></line>
+              </svg>
+              <div class="relative z-10 flex flex-col items-center">
+                <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/02.jpg</span>
+                <p class="font-serif text-xl text-moss font-medium mb-3.5">Sala de espera</p>
+              </div>
+            </div>
+            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
+              <span class="text-xs font-medium">Sala de espera</span>
+            </div>
+          </div>
+
+          <!-- Slot 5: fotos/01.jpg (Fachada e estacionamento no final como referência prática) -->
+          <div data-img-slot="gallery-5" data-slot-index="5" data-loaded="true" data-filename="01.jpg" data-caption="Fachada e estacionamento — Jardim América" class="gallery-slot col-span-1 lg:col-span-4 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/01.jpg" data-export-src="fotos/01.jpg" alt="Consultório de Psicologia no Jardim América — Fachada e estacionamento" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-bl from-[#F6F1EA] to-[#E7DDD0] relative hidden">
               <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 300 225" fill="none">
                 <line x1="60" y1="30" x2="60" y2="195" stroke="#1F3633" stroke-opacity="0.25"></line>
@@ -780,34 +764,13 @@
                 <line x1="30" y1="112" x2="270" y2="112" stroke="#A67B5B" stroke-opacity="0.45"></line>
               </svg>
               <div class="relative z-10 flex flex-col items-center">
-                <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/7.jpg</span>
-                <p class="font-serif text-lg text-moss font-medium mb-3">Iluminação e serenidade</p>
-                
+                <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/01.jpg</span>
+                <p class="font-serif text-lg text-moss font-medium mb-3">Fachada e estacionamento</p>
               </div>
             </div>
-            <div class="gallery-caption absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
-              <span class="text-xs font-medium">Iluminação e serenidade</span>
+            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
+              <span class="text-xs font-medium">Fachada e estacionamento</span>
             </div>
-            
-          </div>
-
-          <!-- Slot 6: fotos/8.jpg -->
-          <div data-img-slot="gallery-6" data-slot-index="6" data-loaded="true" data-filename="8.jpg" data-caption="Espaço reservado" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/8.jpg" data-export-src="fotos/8.jpg" alt="Consultório de Psicologia — Espaço reservado" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-            <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-tl from-[#EFE7DC] to-[#FAF8F5] relative hidden">
-              <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 300 225" fill="none">
-                <rect x="45" y="30" width="210" height="165" rx="82" stroke="#A67B5B" stroke-width="1"></rect>
-              </svg>
-              <div class="relative z-10 flex flex-col items-center">
-                <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/8.jpg</span>
-                <p class="font-serif text-lg text-moss font-medium mb-3">Espaço reservado</p>
-                
-              </div>
-            </div>
-            <div class="gallery-caption absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
-              <span class="text-xs font-medium">Espaço reservado</span>
-            </div>
-            
           </div>
         </div>
       </div>
@@ -1477,7 +1440,7 @@
     let toastTimer = null;
 
     // Nomes esperados na pasta fotos/ para correspondência automática no upload múltiplo
-    const galleryFileMap = ['01.jpg', '02.jpg', '03.jpg', '5.jpg', '6.jpg', '7.jpg', '8.jpg'];
+    const galleryFileMap = ['7.jpg', '03.jpg', '6.jpg', '5.jpg', '02.jpg', '01.jpg'];
 
     document.addEventListener('DOMContentLoaded', () => {
       try {
@@ -1840,15 +1803,14 @@
           const files = Array.from(e.target.files || []).filter((f) => f.type.startsWith('image/'));
           if (!files.length) return;
 
-          // Mapeamento inteligente pelo número/nome do arquivo (01/1, 02/2, 03/3, 5/05, 6/06, 7/07, 8/08)
+          // Mapeamento inteligente pelo número/nome do arquivo (7/07, 03/3, 6/06, 5/05, 02/2, 01/1)
           const slotMatchers = [
-            /^(0?1)(\D|$)/i,
-            /^(0?2)(\D|$)/i,
-            /^(0?3)(\D|$)/i,
-            /^(0?5)(\D|$)/i,
-            /^(0?6)(\D|$)/i,
             /^(0?7)(\D|$)/i,
-            /^(0?8)(\D|$)/i
+            /^(0?3)(\D|$)/i,
+            /^(0?6)(\D|$)/i,
+            /^(0?5)(\D|$)/i,
+            /^(0?2)(\D|$)/i,
+            /^(0?1)(\D|$)/i
           ];
 
           const assignedSlots = new Set();
@@ -1875,7 +1837,7 @@
 
           // Preenche eventuais slots livres com arquivos que tinham outros nomes
           unmatchedFiles.forEach((file) => {
-            for (let i = 0; i < 7; i++) {
+            for (let i = 0; i < galleryFileMap.length; i++) {
               if (!assignedSlots.has(i)) {
                 assignedSlots.add(i);
                 applyGalleryPreviewImage(i, URL.createObjectURL(file));
