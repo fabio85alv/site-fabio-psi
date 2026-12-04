@@ -71,6 +71,10 @@
   "url": "https://fabiomeirellespsi.com.br/"
 }</script>
 
+  <!-- Otimização de carregamento prioritário (LCP) -->
+  <link rel="preload" as="image" href="fotos/retrato-1.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://cdn.tailwindcss.com">
+
   <!-- Google Fonts: Cormorant Garamond (Títulos Editoriais) & Plus Jakarta Sans (Corpo e UI) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
@@ -209,11 +213,11 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 sm:h-20">
         <!-- Assinatura Editorial + CRP -->
-        <a href="#inicio" class="group flex flex-col focus:outline-none">
-          <span class="font-serif text-xl sm:text-2xl font-semibold tracking-tight text-moss group-hover:text-mossLight transition-colors leading-none">
+        <a href="#inicio" class="group flex flex-col focus:outline-none min-w-0">
+          <span class="font-serif text-[1.2rem] sm:text-2xl font-semibold tracking-tight text-moss group-hover:text-mossLight transition-colors leading-none">
             Fabio Meirelles Alves
           </span>
-          <span class="text-[11px] sm:text-xs tracking-[0.12em] uppercase text-warmgray mt-1 font-medium">
+          <span class="text-[9.5px] sm:text-xs tracking-[0.06em] sm:tracking-[0.12em] uppercase text-warmgray mt-1 font-medium whitespace-nowrap">
             Psicólogo &amp; Psicanalista • CRP 06/132526
           </span>
         </a>
@@ -274,33 +278,33 @@
 
   <main>
     <!-- ==================== 2. HERO (PRIMEIRA DOBRA DE CONVERSÃO) ==================== -->
-    <section id="inicio" class="relative pt-24 pb-12 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28 overflow-hidden">
+    <section id="inicio" class="relative pt-20 pb-8 sm:pt-28 sm:pb-16 lg:pt-28 lg:pb-16 overflow-hidden">
       <!-- Elementos atmosféricos discretos -->
       <div class="pointer-events-none absolute -top-24 right-0 w-[34rem] h-[34rem] rounded-full bg-sand/85 blur-3xl opacity-75 -z-10"></div>
       <div class="pointer-events-none absolute bottom-0 -left-24 w-96 h-96 rounded-full bg-terracotta/5 blur-3xl -z-10"></div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-14 items-center">
-          <!-- Coluna Esquerda: Mensagem Principal + CTAs -->
-          <div class="lg:col-span-7 space-y-4 sm:space-y-7 reveal visible">
-            <!-- Selo discreto com CRP -->
-            <div class="hidden sm:inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-sand border border-sandDark/90 text-xs sm:text-sm font-medium text-moss">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
+          <!-- Coluna Esquerda: Mensagem Principal + CTA Único de Destaque -->
+          <div class="lg:col-span-7 space-y-3 sm:space-y-5 reveal visible">
+            <!-- Selo discreto no computador -->
+            <div class="hidden sm:inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-sand border border-sandDark/90 text-xs sm:text-sm font-medium text-moss">
               <span class="w-2 h-2 rounded-full bg-terracotta"></span>
               <span>Psicologia Clínica &amp; Psicanálise • CRP 06/132526</span>
             </div>
 
             <!-- Headline H1 -->
-            <h1 class="font-serif text-[2.2rem] sm:text-5xl lg:text-[3.75rem] font-medium text-charcoal leading-[1.08] tracking-tight">
+            <h1 class="font-serif text-[1.9rem] sm:text-5xl lg:text-[3.35rem] font-medium text-charcoal leading-[1.08] tracking-tight">
               Um espaço de escuta ética, singular e qualificada.
             </h1>
 
             <!-- Subtítulo -->
-            <p class="text-base sm:text-lg text-warmgray leading-relaxed max-w-2xl">
+            <p class="text-[15px] sm:text-lg text-warmgray leading-snug sm:leading-relaxed max-w-2xl">
               Sou <strong class="font-semibold text-charcoal">Fabio Meirelles Alves</strong>, psicólogo e psicanalista, com graduação e mestrado em Psicologia pela USP. Há mais de 10 anos atendo adolescentes e adultos, presencialmente no Jardim América (Ribeirão Preto) e online.
             </p>
 
-            <!-- Botões de Conversão -->
-            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1 sm:pt-2">
+            <!-- CTA Principal Único (Lei de Hick) + Link Secundário Discreto -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-5 pt-1 sm:pt-2">
               <a href="https://wa.me/5516992128927?text=Ol%C3%A1%2C%20Fabio.%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20sobre%20disponibilidade%20para%20uma%20primeira%20conversa." data-whatsapp-link="" data-track-source="hero_primary_cta" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-moss hover:bg-mossDark text-linen text-sm sm:text-base font-medium shadow-editorial transition-all duration-200 hover:-translate-y-0.5">
                 <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M12.031 2c-5.516 0-9.998 4.482-9.998 9.998 0 1.763.461 3.485 1.335 5.002L2 22l5.134-1.347a9.954 9.954 0 004.897 1.281h.004c5.515 0 9.997-4.482 9.997-9.998 0-2.671-1.04-5.182-2.929-7.07A9.935 9.935 0 0012.031 2zm5.828 14.213c-.246.693-1.434 1.326-1.996 1.409-.513.076-1.179.108-1.903-.122-.438-.139-1.002-.326-1.724-.638-3.033-1.31-5.014-4.37-5.166-4.573-.151-.202-1.233-1.641-1.233-3.131 0-1.49.78-2.223 1.057-2.526.277-.303.604-.379.806-.379.201 0 .403.002.579.01.186.009.435-.071.681.52.252.606.856 2.094.931 2.246.076.151.126.328.025.53-.101.202-.151.328-.302.505-.151.177-.318.395-.454.53-.151.151-.309.316-.133.619.177.303.785 1.295 1.685 2.098 1.157 1.032 2.133 1.352 2.435 1.503.303.151.479.126.655-.076.177-.202.756-.883.957-1.186.202-.303.403-.253.681-.151.277.101 1.764.832 2.066.984.303.151.504.227.579.354.076.126.076.732-.17 1.425z"></path>
@@ -308,7 +312,7 @@
                 <span>Agendar conversa no WhatsApp</span>
               </a>
 
-              <a href="#atendimento" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 sm:px-6 sm:py-4 rounded-2xl border border-moss/30 hover:border-moss text-moss hover:bg-moss/5 text-sm sm:text-base font-medium transition-all duration-200">
+              <a href="#atendimento" class="inline-flex items-center justify-center gap-1.5 py-1.5 sm:px-2 text-moss/90 hover:text-moss text-sm font-medium underline underline-offset-4 decoration-terracotta/50 hover:decoration-moss transition-colors">
                 <span>Como funciona o atendimento</span>
                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3"></path>
@@ -317,23 +321,23 @@
             </div>
 
             <!-- Nota discreta de acolhimento -->
-            <p class="text-xs text-warmgray flex items-center gap-2 pt-1">
-              <svg class="w-4 h-4 text-terracotta shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <p class="text-xs text-warmgray flex items-start sm:items-center gap-2">
+              <svg class="w-4 h-4 text-terracotta shrink-0 mt-0.5 sm:mt-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"></path>
               </svg>
               <span>Contato inicial sigiloso para verificação de disponibilidade e entrevista preliminar.</span>
             </p>
           </div>
 
-          <!-- Coluna Direita: Moldura Editorial da Foto de Retrato 1 -->
+          <!-- Coluna Direita: Moldura Editorial da Foto de Retrato 1 (visível acima da dobra no celular e no computador) -->
           <div class="lg:col-span-5 reveal visible">
-            <div class="relative mx-auto max-w-md lg:max-w-none">
+            <div class="relative mx-auto max-w-md lg:max-w-[430px] lg:ml-auto">
               <!-- Moldura deslocada em terracota suave -->
-              <div class="absolute -inset-3 sm:-inset-4 rounded-[2rem] border border-terracotta/30 translate-x-2 translate-y-2 pointer-events-none"></div>
+              <div class="absolute -inset-2.5 sm:-inset-4 rounded-[2rem] border border-terracotta/30 translate-x-1.5 translate-y-1.5 sm:translate-x-2 sm:translate-y-2 pointer-events-none"></div>
 
-              <div id="slot-hero" data-img-slot="hero" data-loaded="true" class="group relative aspect-[4/4.6] sm:aspect-[4/5] w-full rounded-[1.75rem] overflow-hidden bg-sand shadow-editorial border border-sandDark/90">
-                <!-- Foto real (procura fotos/retrato-1.jpg na publicação; aceita upload local no preview) -->
-                <img id="img-hero" src="fotos/retrato-1.jpg" fetchpriority="high" decoding="async" data-export-src="fotos/retrato-1.jpg" alt="Fabio Meirelles Alves — Psicólogo e Psicanalista em Ribeirão Preto e Online" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]">
+              <div id="slot-hero" data-img-slot="hero" data-loaded="true" class="group relative aspect-[4/4.15] sm:aspect-[4/4.85] w-full rounded-[1.5rem] sm:rounded-[1.75rem] overflow-hidden bg-sand shadow-editorial border border-sandDark/90">
+                <!-- Foto real -->
+                <img id="img-hero" src="fotos/retrato-1.jpg" fetchpriority="high" decoding="async" data-export-src="fotos/retrato-1.jpg" alt="Fabio Meirelles Alves — Psicólogo e Psicanalista em Ribeirão Preto e Online" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.02]">
 
                 <!-- Placeholder editorial elegante -->
                 <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-br from-[#F5F0E8] via-[#EDE6DC] to-[#E4DACD] relative hidden">
@@ -353,25 +357,18 @@
                       fotos/retrato-1.jpg
                     </span>
                     <p class="font-serif text-2xl text-moss font-medium leading-snug mb-2">
-                      Foto de Retrato 1 — ex.: foto no sofá
+                      Foto de Retrato 1
                     </p>
-                    <p class="text-xs text-warmgray leading-relaxed mb-6">
-                      Carregue sua foto agora para pré-visualizar o resultado real na primeira dobra.
-                    </p>
-                    
                   </div>
                 </div>
 
-                <!-- Botão discreto para trocar no preview -->
-                
-
-                <!-- Assinatura flutuante na base (alto contraste) -->
-                <div class="absolute bottom-4 left-4 right-4 bg-linen/95 backdrop-blur-md rounded-2xl px-4 py-3.5 border border-sandDark shadow-editorial flex items-center justify-between gap-2.5 pointer-events-none" style="background-color: rgba(250, 248, 245, 0.96);">
-                  <div>
-                    <p class="font-serif text-lg font-semibold text-mossDark leading-tight">Fabio Meirelles Alves</p>
-                    <p class="text-[11px] font-medium text-charcoal mt-0.5">Psicanalista • Graduação e Mestrado USP</p>
+                <!-- Assinatura flutuante compacta na base (sem quebrar o nome no celular) -->
+                <div class="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 bg-linen/95 backdrop-blur-md rounded-xl sm:rounded-2xl px-3.5 py-2.5 sm:px-4 sm:py-3 border border-sandDark shadow-editorial flex items-center justify-between gap-2 pointer-events-none" style="background-color: rgba(250, 248, 245, 0.96);">
+                  <div class="min-w-0">
+                    <p class="font-serif text-[15px] sm:text-lg font-semibold text-mossDark leading-tight whitespace-nowrap">Fabio Meirelles Alves</p>
+                    <p class="text-[10.5px] sm:text-[11px] font-medium text-charcoal mt-0.5 truncate">Psicanalista • Graduação e Mestrado USP</p>
                   </div>
-                  <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-moss text-linen shrink-0">CRP 06/132526</span>
+                  <span class="text-[10px] sm:text-[11px] font-semibold px-2 py-1 sm:px-2.5 rounded-lg bg-moss text-linen shrink-0 whitespace-nowrap">CRP 06/132526</span>
                 </div>
               </div>
             </div>
@@ -381,7 +378,7 @@
     </section>
 
     <!-- ==================== 3. FAIXA DE CREDENCIAIS (TRUST BAR) ==================== -->
-    <section class="bg-sand border-y border-sandDark/90 py-7 sm:py-12">
+    <section class="bg-sand border-y border-sandDark/90 py-6 sm:py-10">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-8 lg:gap-6 reveal visible">
           <!-- Credencial 1 -->
@@ -456,13 +453,13 @@
         <!-- 2 Cards Detalhados: Presencial e Online -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-7 sm:gap-8">
           <!-- Presencial -->
-          <div class="reveal bg-white rounded-[2rem] p-8 sm:p-10 border border-sandDark/90 shadow-soft flex flex-col justify-between visible">
+          <div class="reveal bg-white rounded-[1.75rem] sm:rounded-[2rem] p-6 sm:p-10 border border-sandDark/90 shadow-soft flex flex-col justify-between visible">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-6">
-                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand text-moss text-xs font-semibold tracking-wide uppercase">
+              <div class="flex items-center justify-between gap-3 mb-5 sm:mb-6">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-sand text-moss text-[10.5px] sm:text-xs font-semibold tracking-wide uppercase whitespace-nowrap">
                   Jardim América • Ribeirão Preto
                 </span>
-                <div class="w-11 h-11 rounded-2xl bg-moss/10 text-moss flex items-center justify-center">
+                <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl bg-moss/10 text-moss flex items-center justify-center shrink-0">
                   <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21"></path>
                   </svg>
@@ -497,7 +494,7 @@
           </div>
 
           <!-- Online -->
-          <div class="reveal bg-moss text-linen rounded-[2rem] p-8 sm:p-10 shadow-editorial flex flex-col justify-between relative overflow-hidden visible">
+          <div class="reveal bg-moss text-linen rounded-[1.75rem] sm:rounded-[2rem] p-6 sm:p-10 shadow-editorial flex flex-col justify-between relative overflow-hidden visible">
             <div class="pointer-events-none absolute -right-12 -top-12 w-56 h-56 rounded-full bg-white/5 blur-2xl"></div>
             <div class="relative z-10">
               <div class="flex items-center justify-between gap-4 mb-6">
@@ -561,10 +558,10 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-9 lg:gap-16 items-center">
           <!-- Coluna Esquerda: Detalhe do Consultório e Livros de Psicanálise (fotos/8.jpg) -->
-          <div class="order-2 lg:order-1 lg:col-span-5 reveal visible">
+          <div class="lg:col-span-5 reveal visible">
             <div class="relative max-w-md mx-auto lg:max-w-none">
-              <div id="slot-about" data-img-slot="about" data-loaded="true" class="group relative aspect-[4/4.5] sm:aspect-[3/4] w-full rounded-[1.75rem] overflow-hidden bg-linen shadow-editorial border border-sandDark">
-                <img id="img-about" src="fotos/8.jpg" data-export-src="fotos/8.jpg" alt="Consultório de Fabio Meirelles Alves — Livros de psicanálise e espaço de atendimento" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]">
+              <div id="slot-about" data-img-slot="about" data-loaded="true" class="group relative aspect-[4/3.6] sm:aspect-[3/4] w-full rounded-[1.75rem] overflow-hidden bg-linen shadow-editorial border border-sandDark">
+                <img id="img-about" src="fotos/8.jpg" data-export-src="fotos/8.jpg" alt="Consultório de Fabio Meirelles Alves — Livros de psicanálise e espaço de atendimento" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]">
 
                 <!-- Placeholder editorial -->
                 <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-b from-[#FAF8F5] to-[#E9DFD3] relative hidden">
@@ -596,7 +593,7 @@
           </div>
 
           <!-- Coluna Direita: Biografia e Formação -->
-          <div class="order-1 lg:order-2 lg:col-span-7 space-y-6 reveal visible">
+          <div class="lg:col-span-7 space-y-6 reveal visible">
             <div>
               <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Sobre mim</span>
               <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal mt-3 leading-tight">
@@ -646,7 +643,7 @@
       </div>
     </section>
 
-    <!-- ==================== 6. GALERIA DO CONSULTÓRIO (6 FOTOS + LIGHTBOX) ==================== -->
+    <!-- ==================== 6. GALERIA DO CONSULTÓRIO (4 FOTOS SELECIONADAS + LIGHTBOX) ==================== -->
     <section id="consultorio" class="py-14 sm:py-24 lg:py-28">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 sm:mb-12 reveal visible">
@@ -661,115 +658,65 @@
           </div>
         </div>
 
-        <!-- Mosaico Responsivo equilibrado com 6 fotos da pasta fotos/ (sem repetir fotos/8.jpg) -->
-        <div id="gallery-grid" class="grid grid-cols-2 lg:grid-cols-12 gap-3 sm:gap-5 reveal visible">
-          <!-- Slot 0: fotos/7.jpg (Foto principal em destaque no desktop) -->
-          <div data-img-slot="gallery-0" data-slot-index="0" data-loaded="true" data-filename="7.jpg" data-caption="Ambiente principal do consultório" class="gallery-slot col-span-1 lg:col-span-6 aspect-[4/3] lg:aspect-[16/11] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/7.jpg" data-export-src="fotos/7.jpg" alt="Consultório de Psicologia Fabio Meirelles Alves — Ambiente principal" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_62%] transition-transform duration-700 group-hover:scale-105">
+        <!-- Mosaico Editorial 2x2 com as 4 fotos internas mais fortes da pasta fotos/ -->
+        <div id="gallery-grid" class="grid grid-cols-2 gap-3 sm:gap-6 reveal visible">
+          <!-- Slot 0: fotos/7.jpg -->
+          <div data-img-slot="gallery-0" data-slot-index="0" data-loaded="true" data-filename="7.jpg" data-caption="Ambiente principal do consultório" class="gallery-slot aspect-[4/3] sm:aspect-[16/11] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/7.jpg" data-export-src="fotos/7.jpg" alt="Consultório de Psicologia Fabio Meirelles Alves — Ambiente principal" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_64%] transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-[#F4EFE7] via-[#ECE4D9] to-[#E2D7C7] relative hidden">
-              <svg class="absolute inset-0 w-full h-full opacity-35 pointer-events-none" viewBox="0 0 600 400" fill="none" preserveAspectRatio="xMidYMid slice">
-                <rect x="28" y="28" width="544" height="344" rx="16" stroke="#1F3633" stroke-opacity="0.2" stroke-width="1"></rect>
-                <path d="M90 325 L230 190 L330 270 L415 205 L515 325" stroke="#A67B5B" stroke-opacity="0.45" stroke-width="1.2"></path>
-                <circle cx="445" cy="115" r="34" stroke="#1F3633" stroke-opacity="0.25" stroke-width="1"></circle>
-              </svg>
               <div class="relative z-10 flex flex-col items-center">
                 <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1.5">fotos/7.jpg</span>
-                <p class="font-serif text-xl sm:text-2xl text-moss font-medium mb-4">Ambiente principal</p>
+                <p class="font-serif text-xl sm:text-2xl text-moss font-medium">Ambiente principal</p>
               </div>
             </div>
             <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen flex items-end justify-between">
-              <span class="text-xs font-medium">Ambiente principal</span>
+              <span class="text-xs sm:text-sm font-medium">Ambiente principal</span>
               <span class="hidden sm:inline text-[11px] opacity-80">Ampliar</span>
             </div>
           </div>
 
           <!-- Slot 1: fotos/03.jpg -->
-          <div data-img-slot="gallery-1" data-slot-index="1" data-loaded="true" data-filename="03.jpg" data-caption="Conforto e acolhimento" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] lg:aspect-auto relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/03.jpg" data-export-src="fotos/03.jpg" alt="Consultório de Psicologia — Conforto e acolhimento" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_72%] transition-transform duration-700 group-hover:scale-105">
+          <div data-img-slot="gallery-1" data-slot-index="1" data-loaded="true" data-filename="03.jpg" data-caption="Conforto e acolhimento" class="gallery-slot aspect-[4/3] sm:aspect-[16/11] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+            <img src="fotos/03.jpg" data-export-src="fotos/03.jpg" alt="Consultório de Psicologia — Conforto e acolhimento" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_74%] transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-bl from-[#E9E0D4] to-[#F7F3ED] relative hidden">
-              <svg class="absolute inset-0 w-full h-full opacity-30 pointer-events-none" viewBox="0 0 300 400" fill="none" preserveAspectRatio="xMidYMid slice">
-                <rect x="40" y="50" width="220" height="300" rx="110" stroke="#1F3633" stroke-opacity="0.25" stroke-width="1"></rect>
-              </svg>
               <div class="relative z-10 flex flex-col items-center">
                 <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/03.jpg</span>
-                <p class="font-serif text-xl text-moss font-medium mb-3.5">Conforto e acolhimento</p>
+                <p class="font-serif text-xl text-moss font-medium">Conforto e acolhimento</p>
               </div>
             </div>
-            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
-              <span class="text-xs font-medium">Conforto e acolhimento</span>
+            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen flex items-end justify-between">
+              <span class="text-xs sm:text-sm font-medium">Conforto e acolhimento</span>
+              <span class="hidden sm:inline text-[11px] opacity-80">Ampliar</span>
             </div>
           </div>
 
           <!-- Slot 2: fotos/6.jpg -->
-          <div data-img-slot="gallery-2" data-slot-index="2" data-loaded="true" data-filename="6.jpg" data-caption="Sala de atendimento e biblioteca" class="gallery-slot col-span-1 lg:col-span-3 aspect-[4/3] lg:aspect-auto relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+          <div data-img-slot="gallery-2" data-slot-index="2" data-loaded="true" data-filename="6.jpg" data-caption="Sala de atendimento e biblioteca" class="gallery-slot aspect-[4/3] sm:aspect-[16/11] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
             <img src="fotos/6.jpg" data-export-src="fotos/6.jpg" alt="Consultório de Psicologia — Sala de atendimento e biblioteca" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_62%] transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-tr from-[#EBE3D8] to-[#FAF7F2] relative hidden">
-              <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 300 225" fill="none">
-                <circle cx="150" cy="112" r="60" stroke="#1F3633" stroke-opacity="0.3" stroke-width="1"></circle>
-                <circle cx="150" cy="112" r="32" stroke="#A67B5B" stroke-width="1"></circle>
-              </svg>
               <div class="relative z-10 flex flex-col items-center">
                 <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/6.jpg</span>
-                <p class="font-serif text-lg text-moss font-medium mb-3">Sala e biblioteca</p>
+                <p class="font-serif text-lg text-moss font-medium">Sala e biblioteca</p>
               </div>
             </div>
-            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
-              <span class="text-xs font-medium">Sala e biblioteca</span>
+            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen flex items-end justify-between">
+              <span class="text-xs sm:text-sm font-medium">Sala e biblioteca</span>
+              <span class="hidden sm:inline text-[11px] opacity-80">Ampliar</span>
             </div>
           </div>
 
           <!-- Slot 3: fotos/5.jpg -->
-          <div data-img-slot="gallery-3" data-slot-index="3" data-loaded="true" data-filename="5.jpg" data-caption="Espaço reservado e silencioso" class="gallery-slot col-span-1 lg:col-span-4 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
+          <div data-img-slot="gallery-3" data-slot-index="3" data-loaded="true" data-filename="5.jpg" data-caption="Espaço reservado e silencioso" class="gallery-slot aspect-[4/3] sm:aspect-[16/11] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
             <img src="fotos/5.jpg" data-export-src="fotos/5.jpg" alt="Consultório de Psicologia — Espaço reservado e silencioso" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_65%] transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-br from-[#F3EDE5] to-[#E6DDD0] relative hidden">
-              <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 300 225" fill="none">
-                <path d="M25 180 Q150 90 275 180" stroke="#A67B5B" stroke-width="1.2"></path>
-                <rect x="20" y="20" width="260" height="185" rx="12" stroke="#1F3633" stroke-opacity="0.25"></rect>
-              </svg>
               <div class="relative z-10 flex flex-col items-center">
                 <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/5.jpg</span>
-                <p class="font-serif text-lg text-moss font-medium mb-3">Espaço reservado</p>
+                <p class="font-serif text-lg text-moss font-medium">Espaço reservado</p>
               </div>
             </div>
-            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
-              <span class="text-xs font-medium">Espaço reservado</span>
-            </div>
-          </div>
-
-          <!-- Slot 4: fotos/02.jpg -->
-          <div data-img-slot="gallery-4" data-slot-index="4" data-loaded="true" data-filename="02.jpg" data-caption="Sala de espera" class="gallery-slot col-span-1 lg:col-span-4 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/02.jpg" data-export-src="fotos/02.jpg" alt="Consultório de Psicologia — Sala de espera" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_58%] transition-transform duration-700 group-hover:scale-105">
-            <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-tr from-[#EFE8DE] to-[#FAF7F2] relative hidden">
-              <svg class="absolute inset-0 w-full h-full opacity-30 pointer-events-none" viewBox="0 0 300 400" fill="none" preserveAspectRatio="xMidYMid slice">
-                <circle cx="150" cy="180" r="85" stroke="#A67B5B" stroke-width="1" stroke-dasharray="4 4"></circle>
-                <line x1="40" y1="320" x2="260" y2="320" stroke="#1F3633" stroke-opacity="0.3" stroke-width="1"></line>
-              </svg>
-              <div class="relative z-10 flex flex-col items-center">
-                <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/02.jpg</span>
-                <p class="font-serif text-xl text-moss font-medium mb-3.5">Sala de espera</p>
-              </div>
-            </div>
-            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
-              <span class="text-xs font-medium">Sala de espera</span>
-            </div>
-          </div>
-
-          <!-- Slot 5: fotos/01.jpg (Fachada e estacionamento no final como referência prática) -->
-          <div data-img-slot="gallery-5" data-slot-index="5" data-loaded="true" data-filename="01.jpg" data-caption="Fachada e estacionamento — Jardim América" class="gallery-slot col-span-1 lg:col-span-4 aspect-[4/3] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/01.jpg" data-export-src="fotos/01.jpg" alt="Consultório de Psicologia no Jardim América — Fachada e estacionamento" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105">
-            <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-bl from-[#F6F1EA] to-[#E7DDD0] relative hidden">
-              <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 300 225" fill="none">
-                <line x1="60" y1="30" x2="60" y2="195" stroke="#1F3633" stroke-opacity="0.25"></line>
-                <line x1="240" y1="30" x2="240" y2="195" stroke="#1F3633" stroke-opacity="0.25"></line>
-                <line x1="30" y1="112" x2="270" y2="112" stroke="#A67B5B" stroke-opacity="0.45"></line>
-              </svg>
-              <div class="relative z-10 flex flex-col items-center">
-                <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/01.jpg</span>
-                <p class="font-serif text-lg text-moss font-medium mb-3">Fachada e estacionamento</p>
-              </div>
-            </div>
-            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen">
-              <span class="text-xs font-medium">Fachada e estacionamento</span>
+            <div class="gallery-caption absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-mossDark/80 via-mossDark/35 to-transparent text-linen flex items-end justify-between">
+              <span class="text-xs sm:text-sm font-medium">Espaço reservado</span>
+              <span class="hidden sm:inline text-[11px] opacity-80">Ampliar</span>
             </div>
           </div>
         </div>
@@ -1440,7 +1387,7 @@
     let toastTimer = null;
 
     // Nomes esperados na pasta fotos/ para correspondência automática no upload múltiplo
-    const galleryFileMap = ['7.jpg', '03.jpg', '6.jpg', '5.jpg', '02.jpg', '01.jpg'];
+    const galleryFileMap = ['7.jpg', '03.jpg', '6.jpg', '5.jpg'];
 
     document.addEventListener('DOMContentLoaded', () => {
       try {
@@ -1803,14 +1750,12 @@
           const files = Array.from(e.target.files || []).filter((f) => f.type.startsWith('image/'));
           if (!files.length) return;
 
-          // Mapeamento inteligente pelo número/nome do arquivo (7/07, 03/3, 6/06, 5/05, 02/2, 01/1)
+          // Mapeamento inteligente pelo número/nome do arquivo (7/07, 03/3, 6/06, 5/05)
           const slotMatchers = [
             /^(0?7)(\D|$)/i,
             /^(0?3)(\D|$)/i,
             /^(0?6)(\D|$)/i,
-            /^(0?5)(\D|$)/i,
-            /^(0?2)(\D|$)/i,
-            /^(0?1)(\D|$)/i
+            /^(0?5)(\D|$)/i
           ];
 
           const assignedSlots = new Set();
@@ -2200,7 +2145,7 @@
         // Remove todos os elementos exclusivos do preview (painel, botões de editar, inputs de upload)
         clone.querySelectorAll('.preview-only').forEach((el) => el.remove());
 
-        // Restaura caminhos leves e relativos (fotos/retrato-1.jpg, fotos/01.jpg ... fotos/8.jpg)
+        // Restaura caminhos leves e relativos (fotos/retrato-1.jpg, fotos/8.jpg, fotos/7.jpg, fotos/03.jpg, fotos/6.jpg, fotos/5.jpg)
         clone.querySelectorAll('img[data-export-src]').forEach((img) => {
           const canonicalSrc = img.getAttribute('data-export-src');
           if (canonicalSrc) {
