@@ -74,106 +74,27 @@
 
   <!-- Otimização de carregamento prioritário (LCP) -->
   <link rel="preload" as="image" href="fotos/retrato-1.jpg" fetchpriority="high">
-  <link rel="preconnect" href="https://cdn.tailwindcss.com">
 
-  <!-- Google Fonts: Cormorant Garamond (Títulos Editoriais) & Plus Jakarta Sans (Corpo e UI) -->
+  <!-- Google Fonts (carregamento assíncrono sem bloquear a renderização) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap"></noscript>
 
-  <!-- Tailwind CSS via CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            linen: '#FAF8F5',
-            sand: '#F2EDE6',
-            sandDark: '#E5DDD1',
-            moss: '#1F3633',
-            mossDark: '#162725',
-            mossLight: '#2E4C48',
-            terracotta: '#A67B5B',
-            terracottaLight: '#C59C7E',
-            charcoal: '#222928',
-            warmgray: '#57605E',
-          },
-          fontFamily: {
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
-          },
-          boxShadow: {
-            editorial: '0 22px 50px -22px rgba(31, 54, 51, 0.16)',
-            soft: '0 10px 28px -12px rgba(34, 41, 40, 0.08)',
-          }
-        }
-      }
-    };
-  </script>
-
-  <!-- Estilos auxiliares para animações suaves, acordeão e painel lateral -->
+  <!-- CSS otimizado embutido (zero bloqueio de renderização) -->
   <style>
-    body {
-      background-color: #FAF8F5;
-      color: #222928;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    /* Revelação suave ao rolar a página */
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* Acordeão FAQ suave via CSS Grid */
-    .accordion-content {
-      display: grid;
-      grid-template-rows: 0fr;
-      transition: grid-template-rows 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .accordion-item[data-open="true"] .accordion-content {
-      grid-template-rows: 1fr;
-    }
-    .accordion-inner {
-      overflow: hidden;
-    }
-    .accordion-icon {
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .accordion-item[data-open="true"] .accordion-icon {
-      transform: rotate(45deg);
-    }
-
-    /* Drawer lateral de personalização */
-    .drawer-panel {
-      transform: translateX(100%);
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .drawer-open .drawer-panel {
-      transform: translateX(0);
-    }
-
-    /* Barra de rolagem discreta */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #FAF8F5;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #D6CCC0;
-      border-radius: 9999px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #A67B5B;
-    }
+*,::before,::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-blur: ;--tw-backdrop-blur: ;}html{line-height:1.5;-webkit-text-size-adjust:100%;font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif}body{margin:0;line-height:inherit;background-color:#FAF8F5;color:#222928;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit;margin:0}p,blockquote,figure,hr{margin:0}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}ol,ul{list-style:none;margin:0;padding:0}button,input,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,[type='button'],[type='submit']{-webkit-appearance:button;background-color:transparent;background-image:none;cursor:pointer}img,svg{display:block;vertical-align:middle}img{max-width:100%;height:auto}[hidden]{display:none}
+.scroll-smooth{scroll-behavior:smooth}.cursor-pointer{cursor:pointer}.pointer-events-none{pointer-events:none}.resize-none{resize:none}.absolute{position:absolute}.fixed{position:fixed}.relative{position:relative}.-z-10{z-index:-10}.z-10{z-index:10}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.z-\[60\]{z-index:60}.-inset-2\.5{inset:-0.625rem}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.-left-24{left:-6rem}.-right-12{right:-3rem}.-top-12{top:-3rem}.-top-24{top:-6rem}.bottom-0{bottom:0px}.bottom-3{bottom:0.75rem}.bottom-5{bottom:1.25rem}.bottom-6{bottom:1.5rem}.left-1\/2{left:50%}.left-3{left:0.75rem}.right-0{right:0px}.right-3{right:0.75rem}.right-5{right:1.25rem}.top-0{top:0px}.top-5{top:1.25rem}.block{display:block}.flex{display:flex}.grid{display:grid}.inline-flex{display:inline-flex}.hidden{display:none}.flex-1{flex:1 1 0%}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.items-end{align-items:flex-end}.items-start{align-items:flex-start}.items-stretch{align-items:stretch}.justify-between{justify-content:space-between}.justify-center{justify-content:center}.min-w-0{min-width:0px}.shrink-0{flex-shrink:0}.overflow-hidden{overflow:hidden}.overflow-x-hidden{overflow-x:hidden}.overflow-y-auto{overflow-y:auto}.break-all{word-break:break-all}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.gap-1\.5{gap:0.375rem}.gap-10{gap:2.5rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-7{gap:1.75rem}.gap-8{gap:2rem}.gap-9{gap:2.25rem}.space-x-3 > :not([hidden]) ~ :not([hidden]){margin-left:0.75rem}.space-x-6 > :not([hidden]) ~ :not([hidden]){margin-left:1.5rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){margin-top:0.25rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){margin-top:0.5rem}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){margin-top:0.625rem}.space-y-3 > :not([hidden]) ~ :not([hidden]){margin-top:0.75rem}.space-y-4 > :not([hidden]) ~ :not([hidden]){margin-top:1rem}.space-y-5 > :not([hidden]) ~ :not([hidden]){margin-top:1.25rem}.space-y-6 > :not([hidden]) ~ :not([hidden]){margin-top:1.5rem}.aspect-\[4\/3\.6\]{aspect-ratio:4/3.6}.aspect-\[4\/3\]{aspect-ratio:4/3}.aspect-\[4\/4\.15\]{aspect-ratio:4/4.15}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-56{height:14rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-96{height:24rem}.h-\[34rem\]{height:34rem}.h-full{height:100%}.max-h-\[76vh\]{max-height:76vh}.max-h-\[85vh\]{max-height:85vh}.max-h-\[88vh\]{max-height:88vh}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-7xl{max-width:80rem}.max-w-full{max-width:100%}.max-w-md{max-width:28rem}.max-w-xs{max-width:20rem}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-14{width:3.5rem}.w-16{width:4rem}.w-2{width:0.5rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-56{width:14rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-96{width:24rem}.w-\[34rem\]{width:34rem}.w-auto{width:auto}.w-full{width:100%}.object-contain{object-fit:contain}.object-cover{object-fit:cover}.object-\[center_62\%\]{object-position:center 62%}.object-\[center_64\%\]{object-position:center 64%}.object-\[center_65\%\]{object-position:center 65%}.object-\[center_74\%\]{object-position:center 74%}.object-center{object-position:center}.object-top{object-position:top}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.p-8{padding:2rem}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-14{padding-top:3.5rem;padding-bottom:3.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-10{margin-bottom:2.5rem}.mb-2{margin-bottom:0.5rem}.mb-2\.5{margin-bottom:0.625rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-7{margin-bottom:1.75rem}.mb-8{margin-bottom:2rem}.mb-9{margin-bottom:2.25rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.pb-10{padding-bottom:2.5rem}.pb-12{padding-bottom:3rem}.pb-6{padding-bottom:1.5rem}.pb-8{padding-bottom:2rem}.pr-0\.5{padding-right:0.125rem}.pt-1{padding-top:0.25rem}.pt-16{padding-top:4rem}.pt-20{padding-top:5rem}.pt-4{padding-top:1rem}.pt-5{padding-top:1.25rem}.pt-6{padding-top:1.5rem}.pt-7{padding-top:1.75rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-\[1\.5rem\]{border-radius:1.5rem}.rounded-\[1\.75rem\]{border-radius:1.75rem}.rounded-\[2rem\]{border-radius:2rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-y{border-top-width:1px;border-bottom-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-moss\/25{border-color:rgb(31 54 51 / 0.25)}.border-sandDark{border-color:rgb(229 221 209)}.border-sandDark\/50{border-color:rgb(229 221 209 / 0.5)}.border-sandDark\/70{border-color:rgb(229 221 209 / 0.7)}.border-sandDark\/80{border-color:rgb(229 221 209 / 0.8)}.border-sandDark\/90{border-color:rgb(229 221 209 / 0.9)}.border-terracotta\/30{border-color:rgb(166 123 91 / 0.3)}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.bg-charcoal\/70{background-color:rgb(34 41 40 / 0.7)}.bg-charcoal\/90{background-color:rgb(34 41 40 / 0.9)}.bg-gradient-to-b{background-image:linear-gradient(to bottom,var(--tw-gradient-stops))}.bg-gradient-to-bl{background-image:linear-gradient(to bottom left,var(--tw-gradient-stops))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.bg-gradient-to-t{background-image:linear-gradient(to top,var(--tw-gradient-stops))}.bg-gradient-to-tr{background-image:linear-gradient(to top right,var(--tw-gradient-stops))}.bg-linen{background-color:rgb(250 248 245)}.bg-linen\/90{background-color:rgb(250 248 245 / 0.9)}.bg-linen\/95{background-color:rgb(250 248 245 / 0.95)}.bg-moss{background-color:rgb(31 54 51)}.bg-moss\/10{background-color:rgb(31 54 51 / 0.1)}.bg-mossDark{background-color:rgb(22 39 37)}.bg-sand{background-color:rgb(242 237 230)}.bg-sand\/70{background-color:rgb(242 237 230 / 0.7)}.bg-sand\/75{background-color:rgb(242 237 230 / 0.75)}.bg-sand\/85{background-color:rgb(242 237 230 / 0.85)}.bg-terracotta{background-color:rgb(166 123 91)}.bg-terracotta\/5{background-color:rgb(166 123 91 / 0.05)}.bg-terracottaLight{background-color:rgb(197 156 126)}.bg-white{background-color:rgb(255 255 255)}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/5{background-color:rgb(255 255 255 / 0.05)}.bg-white\/85{background-color:rgb(255 255 255 / 0.85)}.from-\[\#E9E0D4\]{--tw-gradient-from:#E9E0D4;--tw-gradient-to:rgb(233 224 212 / 0);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-\[\#EBE3D8\]{--tw-gradient-from:#EBE3D8;--tw-gradient-to:rgb(235 227 216 / 0);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-\[\#F3EDE5\]{--tw-gradient-from:#F3EDE5;--tw-gradient-to:rgb(243 237 229 / 0);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-\[\#F4EFE7\]{--tw-gradient-from:#F4EFE7;--tw-gradient-to:rgb(244 239 231 / 0);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-\[\#F5F0E8\]{--tw-gradient-from:#F5F0E8;--tw-gradient-to:rgb(245 240 232 / 0);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-\[\#FAF8F5\]{--tw-gradient-from:#FAF8F5;--tw-gradient-to:rgb(250 248 245 / 0);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-mossDark\/80{--tw-gradient-from:rgb(22 39 37 / 0.8);--tw-gradient-to:rgb(22 39 37 / 0);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-\[\#ECE4D9\]{--tw-gradient-to:rgb(236 228 217 / 0);--tw-gradient-stops:var(--tw-gradient-from),#ECE4D9,var(--tw-gradient-to)}.via-\[\#EDE6DC\]{--tw-gradient-to:rgb(237 230 220 / 0);--tw-gradient-stops:var(--tw-gradient-from),#EDE6DC,var(--tw-gradient-to)}.via-mossDark\/35{--tw-gradient-to:rgb(22 39 37 / 0);--tw-gradient-stops:var(--tw-gradient-from),rgb(22 39 37 / 0.35),var(--tw-gradient-to)}.to-\[\#E2D7C7\]{--tw-gradient-to:#E2D7C7}.to-\[\#E4DACD\]{--tw-gradient-to:#E4DACD}.to-\[\#E6DDD0\]{--tw-gradient-to:#E6DDD0}.to-\[\#E9DFD3\]{--tw-gradient-to:#E9DFD3}.to-\[\#F7F3ED\]{--tw-gradient-to:#F7F3ED}.to-\[\#FAF7F2\]{--tw-gradient-to:#FAF7F2}.to-transparent{--tw-gradient-to:transparent}.font-sans{font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif}.font-serif{font-family:"Cormorant Garamond",Georgia,serif}.font-medium{font-weight:500}.font-semibold{font-weight:600}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[1\.2rem\]{font-size:1.2rem}.text-\[1\.9rem\]{font-size:1.9rem}.text-\[10\.5px\]{font-size:10.5px}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[15px\]{font-size:15px}.text-\[9\.5px\]{font-size:9.5px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-center{text-align:center}.text-charcoal{color:rgb(34 41 40)}.text-charcoal\/90{color:rgb(34 41 40 / 0.9)}.text-left{text-align:left}.text-linen{color:rgb(250 248 245)}.text-linen\/50{color:rgb(250 248 245 / 0.5)}.text-linen\/55{color:rgb(250 248 245 / 0.55)}.text-linen\/75{color:rgb(250 248 245 / 0.75)}.text-linen\/80{color:rgb(250 248 245 / 0.8)}.text-linen\/85{color:rgb(250 248 245 / 0.85)}.text-linen\/90{color:rgb(250 248 245 / 0.9)}.text-moss{color:rgb(31 54 51)}.text-moss\/90{color:rgb(31 54 51 / 0.9)}.text-mossDark{color:rgb(22 39 37)}.text-terracotta{color:rgb(166 123 91)}.text-terracottaLight{color:rgb(197 156 126)}.text-warmgray{color:rgb(87 96 94)}.underline{text-decoration-line:underline}.uppercase{text-transform:uppercase}.decoration-terracotta\/50{text-decoration-color:rgb(166 123 91 / 0.5)}.underline-offset-4{text-underline-offset:4px}.leading-\[1\.08\]{line-height:1.08}.leading-\[1\.8\]{line-height:1.8}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-\[0\.06em\]{letter-spacing:0.06em}.tracking-\[0\.12em\]{letter-spacing:0.12em}.tracking-\[0\.14em\]{letter-spacing:0.14em}.tracking-\[0\.16em\]{letter-spacing:0.16em}.tracking-\[0\.18em\]{letter-spacing:0.18em}.tracking-\[0\.2em\]{letter-spacing:0.2em}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.opacity-0{opacity:0}.opacity-100{opacity:1}.opacity-35{opacity:0.35}.opacity-40{opacity:0.4}.opacity-75{opacity:0.75}.opacity-80{opacity:0.8}.stroke-\[1\.5\]{stroke-width:1.5}.shadow-2xl{box-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25)}.shadow-editorial{box-shadow:0 22px 50px -22px rgba(31,54,51,0.16)}.shadow-soft{box-shadow:0 10px 28px -12px rgba(34,41,40,0.08)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur);backdrop-filter:var(--tw-backdrop-blur)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur);backdrop-filter:var(--tw-backdrop-blur)}.blur-2xl{--tw-blur:blur(40px);filter:var(--tw-blur)}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur)}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-x-1\.5{--tw-translate-x:0.375rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-0{--tw-translate-y:0px;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-1\.5{--tw-translate-y:0.375rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-3{--tw-translate-y:0.75rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4,0,0.2,1);transition-duration:150ms}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(0.4,0,0.2,1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4,0,0.2,1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.duration-700{transition-duration:700ms}
+.selection\:bg-terracotta\/20 *::selection,.selection\:bg-terracotta\/20::selection{background-color:rgb(166 123 91 / 0.2)}.selection\:text-moss *::selection,.selection\:text-moss::selection{color:rgb(31 54 51)}
+.placeholder\:text-warmgray\/60::placeholder{color:rgb(87 96 94 / 0.6)}
+.hover\:border-moss:hover{border-color:rgb(31 54 51)}.hover\:border-terracotta\/45:hover{border-color:rgb(166 123 91 / 0.45)}.hover\:border-terracotta\/50:hover{border-color:rgb(166 123 91 / 0.5)}.hover\:bg-moss:hover{background-color:rgb(31 54 51)}.hover\:bg-mossDark:hover{background-color:rgb(22 39 37)}.hover\:bg-sand:hover{background-color:rgb(242 237 230)}.hover\:bg-sand\/40:hover{background-color:rgb(242 237 230 / 0.4)}.hover\:bg-sandDark:hover{background-color:rgb(229 221 209)}.hover\:bg-sandDark\/70:hover{background-color:rgb(229 221 209 / 0.7)}.hover\:bg-sandDark\/80:hover{background-color:rgb(229 221 209 / 0.8)}.hover\:bg-white:hover{background-color:rgb(255 255 255)}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:text-linen:hover{color:rgb(250 248 245)}.hover\:text-moss:hover{color:rgb(31 54 51)}.hover\:decoration-moss:hover{text-decoration-color:rgb(31 54 51)}.hover\:shadow-editorial:hover{box-shadow:0 22px 50px -22px rgba(31,54,51,0.16)}.hover\:-translate-y-0\.5:hover{--tw-translate-y:-0.125rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}
+.focus\:border-moss:focus{border-color:rgb(31 54 51)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}
+.group:hover .group-hover\:bg-moss{background-color:rgb(31 54 51)}.group:hover .group-hover\:text-linen{color:rgb(250 248 245)}.group:hover .group-hover\:text-moss{color:rgb(31 54 51)}.group:hover .group-hover\:text-mossLight{color:rgb(46 76 72)}.group:hover .group-hover\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-\[1\.02\]{--tw-scale-x:1.02;--tw-scale-y:1.02;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:translate-x-1{--tw-translate-x:0.25rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}
+@media(min-width:640px){.sm\:-inset-4{inset:-1rem}.sm\:bottom-4{bottom:1rem}.sm\:left-4{left:1rem}.sm\:left-6{left:1.5rem}.sm\:right-4{right:1rem}.sm\:right-6{right:1.5rem}.sm\:block{display:block}.sm\:inline{display:inline}.sm\:inline-flex{display:inline-flex}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:gap-10{gap:2.5rem}.sm\:gap-5{gap:1.25rem}.sm\:gap-6{gap:1.5rem}.sm\:gap-7{gap:1.75rem}.sm\:gap-8{gap:2rem}.sm\:space-y-5 > :not([hidden]) ~ :not([hidden]){margin-top:1.25rem}.sm\:aspect-\[16\/11\]{aspect-ratio:16/11}.sm\:aspect-\[3\/4\]{aspect-ratio:3/4}.sm\:aspect-\[4\/4\.85\]{aspect-ratio:4/4.85}.sm\:h-11{height:2.75rem}.sm\:h-12{height:3rem}.sm\:h-20{height:5rem}.sm\:h-6{height:1.5rem}.sm\:w-11{width:2.75rem}.sm\:w-12{width:3rem}.sm\:w-6{width:1.5rem}.sm\:p-10{padding:2.5rem}.sm\:p-4{padding:1rem}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}.sm\:px-10{padding-left:2.5rem;padding-right:2.5rem}.sm\:px-2{padding-left:0.5rem;padding-right:0.5rem}.sm\:px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.sm\:px-4{padding-left:1rem;padding-right:1rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:px-7{padding-left:1.75rem;padding-right:1.75rem}.sm\:px-9{padding-left:2.25rem;padding-right:2.25rem}.sm\:py-10{padding-top:2.5rem;padding-bottom:2.5rem}.sm\:py-24{padding-top:6rem;padding-bottom:6rem}.sm\:py-3{padding-top:0.75rem;padding-bottom:0.75rem}.sm\:py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.sm\:py-4{padding-top:1rem;padding-bottom:1rem}.sm\:mb-0{margin-bottom:0px}.sm\:mb-12{margin-bottom:3rem}.sm\:mb-14{margin-bottom:3.5rem}.sm\:mb-16{margin-bottom:4rem}.sm\:mb-3{margin-bottom:0.75rem}.sm\:mb-6{margin-bottom:1.5rem}.sm\:mt-10{margin-top:2.5rem}.sm\:pb-16{padding-bottom:4rem}.sm\:pt-2{padding-top:0.5rem}.sm\:pt-28{padding-top:7rem}.sm\:rounded-2xl{border-radius:1rem}.sm\:rounded-3xl{border-radius:1.5rem}.sm\:rounded-\[1\.75rem\]{border-radius:1.75rem}.sm\:rounded-\[2rem\]{border-radius:2rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-\[1\.7rem\]{font-size:1.7rem}.sm\:text-\[11px\]{font-size:11px}.sm\:text-\[15px\]{font-size:15px}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}.sm\:leading-relaxed{line-height:1.625}.sm\:tracking-\[0\.12em\]{letter-spacing:0.12em}.sm\:translate-x-2{--tw-translate-x:0.5rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.sm\:translate-y-2{--tw-translate-y:0.5rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}}
+@media(min-width:768px){.md\:flex{display:flex}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:items-end{align-items:flex-end}.md\:col-span-3{grid-column:span 3 / span 3}.md\:col-span-4{grid-column:span 4 / span 4}.md\:col-span-5{grid-column:span 5 / span 5}.md\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1024px){.lg\:flex{display:flex}.lg\:hidden{display:none}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.lg\:gap-10{gap:2.5rem}.lg\:gap-12{gap:3rem}.lg\:gap-16{gap:4rem}.lg\:gap-6{gap:1.5rem}.lg\:max-w-\[430px\]{max-width:430px}.lg\:max-w-none{max-width:none}.lg\:p-12{padding:3rem}.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:py-28{padding-top:7rem;padding-bottom:7rem}.lg\:ml-auto{margin-left:auto}.lg\:pb-16{padding-bottom:4rem}.lg\:pr-6{padding-right:1.5rem}.lg\:pt-28{padding-top:7rem}.lg\:border-r{border-right-width:1px}.lg\:border-sandDark{border-color:rgb(229 221 209)}.lg\:text-5xl{font-size:3rem;line-height:1}.lg\:text-\[3\.35rem\]{font-size:3.35rem}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}.reveal.visible{opacity:1;transform:translateY(0)}.accordion-content{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s cubic-bezier(.22,1,.36,1)}.accordion-item[data-open="true"] .accordion-content{grid-template-rows:1fr}.accordion-inner{overflow:hidden}.accordion-icon{transition:transform .35s cubic-bezier(.22,1,.36,1)}.accordion-item[data-open="true"] .accordion-icon{transform:rotate(45deg)}::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#FAF8F5}::-webkit-scrollbar-thumb{background:#D6CCC0;border-radius:9999px}::-webkit-scrollbar-thumb:hover{background:#A67B5B}
   </style>
 
   <!-- Funções antecipadas de tratamento de imagem (evita ícones quebrados caso fotos/ ainda não exista) -->
@@ -555,7 +476,7 @@
           <div class="lg:col-span-5 reveal visible">
             <div class="relative max-w-md mx-auto lg:max-w-none">
               <div id="slot-about" data-img-slot="about" data-loaded="true" class="group relative aspect-[4/3.6] sm:aspect-[3/4] w-full rounded-[1.75rem] overflow-hidden bg-linen shadow-editorial border border-sandDark">
-                <img id="img-about" src="fotos/8.jpg" data-export-src="fotos/8.jpg" alt="Consultório de Fabio Meirelles Alves — Livros de psicanálise e espaço de atendimento" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]">
+                <img id="img-about" src="fotos/8.jpg" data-export-src="fotos/8.jpg" alt="Consultório de Fabio Meirelles Alves — Livros de psicanálise e espaço de atendimento" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]">
 
                 <!-- Placeholder editorial -->
                 <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-b from-[#FAF8F5] to-[#E9DFD3] relative hidden">
@@ -656,7 +577,7 @@
         <div id="gallery-grid" class="grid grid-cols-2 gap-3 sm:gap-6 reveal visible">
           <!-- Slot 0: fotos/7.jpg -->
           <div data-img-slot="gallery-0" data-slot-index="0" data-loaded="true" data-filename="7.jpg" data-caption="Ambiente principal do consultório" class="gallery-slot aspect-[4/3] sm:aspect-[16/11] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/7.jpg" data-export-src="fotos/7.jpg" alt="Consultório de Psicologia Fabio Meirelles Alves — Ambiente principal" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_64%] transition-transform duration-700 group-hover:scale-105">
+            <img src="fotos/7.jpg" data-export-src="fotos/7.jpg" alt="Consultório de Psicologia Fabio Meirelles Alves — Ambiente principal" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_64%] transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-[#F4EFE7] via-[#ECE4D9] to-[#E2D7C7] relative hidden">
               <div class="relative z-10 flex flex-col items-center">
                 <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1.5">fotos/7.jpg</span>
@@ -671,7 +592,7 @@
 
           <!-- Slot 1: fotos/03.jpg -->
           <div data-img-slot="gallery-1" data-slot-index="1" data-loaded="true" data-filename="03.jpg" data-caption="Conforto e acolhimento" class="gallery-slot aspect-[4/3] sm:aspect-[16/11] relative rounded-2xl sm:rounded-3xl overflow-hidden bg-sand border border-sandDark/90 shadow-soft group cursor-pointer">
-            <img src="fotos/03.jpg" data-export-src="fotos/03.jpg" alt="Consultório de Psicologia — Conforto e acolhimento" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_74%] transition-transform duration-700 group-hover:scale-105">
+            <img src="fotos/03.jpg" data-export-src="fotos/03.jpg" alt="Consultório de Psicologia — Conforto e acolhimento" loading="lazy" decoding="async" onload="handleImgLoad(this)" onerror="handleImgError(this)" class="gallery-img w-full h-full object-cover object-[center_74%] transition-transform duration-700 group-hover:scale-105">
             <div data-placeholder="" class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-bl from-[#E9E0D4] to-[#F7F3ED] relative hidden">
               <div class="relative z-10 flex flex-col items-center">
                 <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1">fotos/03.jpg</span>
@@ -1296,16 +1217,6 @@
     </button>
   </div>
 
-  <!-- ==================== PAINEL INTERATIVO "CONFIGURAR & BAIXAR HTML" (REMOVIDO NA EXPORTAÇÃO) ==================== -->
-  
-
-  
-
-  <!-- Inputs ocultos para upload no preview -->
-  
-  
-  
-
   <!-- Toast discreto de feedback (substitui alert/confirm) -->
   <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] pointer-events-none transition-all duration-300 opacity-0 translate-y-3">
     <div class="bg-mossDark text-linen text-xs sm:text-sm font-medium px-5 py-3 rounded-2xl shadow-editorial border border-white/10 flex items-center gap-2.5">
@@ -1316,114 +1227,88 @@
 
   <!-- ==================== SCRIPTS ==================== -->
   <script>
-    /* __SITE_CONFIG_START__ */
     const siteConfig = {
-      "name": "Fabio Meirelles Alves",
-      "crp": "CRP 06/132526",
-      "phoneDigits": "5516992128927",
-      "phoneDisplay": "(16) 99212-8927",
-      "whatsappMessage": "Olá, Fabio. Encontrei seu site e gostaria de saber sobre disponibilidade para uma primeira conversa.",
-      "email": "fmalves85@gmail.com",
-      "address": "Rua João Godoy, 187 – Sala 4, Jardim América",
-      "mapsUrl": "https://www.google.com/maps/dir//Fabio+Alves+-+Psic%C3%B3logo+%7C+Psicanalista,+Rua+Jo%C3%A3o+Godoy,+187+-+Sl+4+-+Jardim+America,+Ribeir%C3%A3o+Preto+-+SP,+14020-680/@-21.1813447,-47.8131019,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x94b9bf7d037fadc1:0x393b8a1e34e047a2!2m2!1d-47.8066863!2d-21.1938202?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
-      "hours": "Segunda a Sexta, das 08h às 19h",
-      "doctoralia": "https://www.doctoralia.com.br/perfil/fabio-alves",
-      "googleAdsId": "",
-      "googleAdsLabel": ""
-};
-    /* __SITE_CONFIG_END__ */
+      name: "Fabio Meirelles Alves",
+      crp: "CRP 06/132526",
+      phoneDigits: "5516992128927",
+      phoneDisplay: "(16) 99212-8927",
+      whatsappMessage: "Olá, Fabio. Encontrei seu site e gostaria de saber sobre disponibilidade para uma primeira conversa.",
+      email: "fmalves85@gmail.com",
+      address: "Rua João Godoy, 187 – Sala 4, Jardim América",
+      mapsUrl: "https://www.google.com/maps/dir//Fabio+Alves+-+Psic%C3%B3logo+%7C+Psicanalista,+Rua+Jo%C3%A3o+Godoy,+187+-+Sl+4+-+Jardim+America,+Ribeir%C3%A3o+Preto+-+SP,+14020-680/@-21.1813447,-47.8131019,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x94b9bf7d037fadc1:0x393b8a1e34e047a2!2m2!1d-47.8066863!2d-21.1938202?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      hours: "Segunda a Sexta, das 08h às 19h",
+      doctoralia: "https://www.doctoralia.com.br/perfil/fabio-alves",
+      googleAdsId: "",
+      googleAdsLabel: ""
+    };
 
-    /* __ARTICLES_DATA_START__ */
-    let articlesData = [
+    const articlesData = [
       {
-            "id": "entrevistas-preliminares",
-            "category": "Processo Analítico",
-            "title": "O que são as entrevistas preliminares na psicanálise?",
-            "summary": "Entenda por que o início de uma análise começa com um tempo de escuta e conversa antes de qualquer pressa por respostas prontas.",
-            "content": [
-                  "Quando alguém decide procurar um psicanalista, é comum chegar com dúvidas práticas e também com certo receio sobre como será a primeira sessão. Na psicanálise, os encontros iniciais recebem o nome de entrevistas preliminares — e eles têm uma função clínica essencial.",
-                  "Mais do que um questionário fechado ou uma avaliação burocrática, as entrevistas preliminares abrem um espaço para que você fale livremente sobre o que o trouxe até ali: um sintoma que insiste, uma angústia difícil de nomear, um impasse nos relacionamentos ou o desejo de compreender melhor a própria história.",
-                  "Esse período inicial também permite que ambos avaliem o encontro. É o momento de perceber se aquela escuta faz sentido para você, esclarecer dúvidas sobre o trabalho analítico e combinar juntos os aspectos práticos — como a frequência das sessões, os horários e os honorários.",
-                  "Iniciar uma análise é apostar em um lugar onde a sua palavra é escutada em sua singularidade. As entrevistas preliminares são justamente a porta de entrada desse percurso."
-            ]
+        id: "entrevistas-preliminares",
+        category: "Processo Analítico",
+        title: "O que são as entrevistas preliminares na psicanálise?",
+        summary: "Entenda por que o início de uma análise começa com um tempo de escuta e conversa antes de qualquer pressa por respostas prontas.",
+        content: [
+          "Quando alguém decide procurar um psicanalista, é comum chegar com dúvidas práticas e também com certo receio sobre como será a primeira sessão. Na psicanálise, os encontros iniciais recebem o nome de entrevistas preliminares — e eles têm uma função clínica essencial.",
+          "Mais do que um questionário fechado ou uma avaliação burocrática, as entrevistas preliminares abrem um espaço para que você fale livremente sobre o que o trouxe até ali: um sintoma que insiste, uma angústia difícil de nomear, um impasse nos relacionamentos ou o desejo de compreender melhor a própria história.",
+          "Esse período inicial também permite que ambos avaliem o encontro. É o momento de perceber se aquela escuta faz sentido para você, esclarecer dúvidas sobre o trabalho analítico e combinar juntos os aspectos práticos — como a frequência das sessões, os horários e os honorários.",
+          "Iniciar uma análise é apostar em um lugar onde a sua palavra é escutada em sua singularidade. As entrevistas preliminares são justamente a porta de entrada desse percurso."
+        ]
       },
       {
-            "id": "psicanalise-online",
-            "category": "Atendimento Online",
-            "title": "Psicanálise online: a escuta funciona através da tela?",
-            "summary": "Uma reflexão sobre como o vínculo transferencial, a fala e o sigilo sustentam o trabalho analítico nos atendimentos à distância.",
-            "content": [
-                  "Uma das perguntas mais frequentes de quem busca atendimento à distância é se a psicanálise online consegue preservar a mesma profundidade do consultório presencial. A experiência clínica dos últimos anos mostra que sim — desde que certos cuidados éticos e de privacidade sejam mantidos.",
-                  "O que sustenta uma análise não é apenas a presença física em uma sala, mas a disposição para falar livremente e a existência de uma escuta qualificada, atenta aos detalhes, às pausas, às repetições e ao que escapa no discurso. A voz, o olhar e o tempo da sessão continuam operando plenamente por meio da videochamada.",
-                  "Para que o atendimento online aconteça com consistência, é importante reservar um espaço tranquilo onde você não seja interrompido e contar com uma conexão estável. Esse pequeno ritual ajuda a criar a borda simbólica da sessão, separando o tempo da análise das urgências do cotidiano.",
-                  "Regulamentado pelo Conselho Federal de Psicologia, o atendimento online também permite que pessoas de outras cidades ou brasileiros que vivem no exterior possam fazer análise em sua língua materna, mantendo o mesmo sigilo e compromisso clínico."
-            ]
+        id: "psicanalise-online",
+        category: "Atendimento Online",
+        title: "Psicanálise online: a escuta funciona através da tela?",
+        summary: "Uma reflexão sobre como o vínculo transferencial, a fala e o sigilo sustentam o trabalho analítico nos atendimentos à distância.",
+        content: [
+          "Uma das perguntas mais frequentes de quem busca atendimento à distância é se a psicanálise online consegue preservar a mesma profundidade do consultório presencial. A experiência clínica dos últimos anos mostra que sim — desde que certos cuidados éticos e de privacidade sejam mantidos.",
+          "O que sustenta uma análise não é apenas a presença física em uma sala, mas a disposição para falar livremente e a existência de uma escuta qualificada, atenta aos detalhes, às pausas, às repetições e ao que escapa no discurso. A voz, o olhar e o tempo da sessão continuam operando plenamente por meio da videochamada.",
+          "Para que o atendimento online aconteça com consistência, é importante reservar um espaço tranquilo onde você não seja interrompido e contar com uma conexão estável. Esse pequeno ritual ajuda a criar a borda simbólica da sessão, separando o tempo da análise das urgências do cotidiano.",
+          "Regulamentado pelo Conselho Federal de Psicologia, o atendimento online também permite que pessoas de outras cidades ou brasileiros que vivem no exterior possam fazer análise em sua língua materna, mantendo o mesmo sigilo e compromisso clínico."
+        ]
       },
       {
-            "id": "ansiedade-pede-palavra",
-            "category": "Clínica Contemporânea",
-            "title": "Quando a ansiedade pede palavra: olhando além do sintoma",
-            "summary": "Em tempos de urgência constante, escutar o que a angústia anuncia pode abrir caminhos mais consistentes do que tentar apenas silenciá-la.",
-            "content": [
-                  "A ansiedade tornou-se uma das queixas mais presentes no consultório contemporâneo. Coração acelerado, insônia, sensação de estar sempre atrasado ou em dívida consigo mesmo: muitas vezes o primeiro impulso é buscar uma técnica imediata para desligar o mal-estar.",
-                  "Embora o alívio seja um desejo legítimo, a psicanálise propõe um passo além. Em vez de tratar a ansiedade apenas como um defeito a ser eliminado, pergunta-se o que ela está tentando comunicar. Frequentemente, a angústia aparece justamente nos pontos em que conflitos, perdas não elaboradas ou exigências excessivas ainda não encontraram lugar na palavra.",
-                  "Vivemos em uma cultura que valoriza a pressa e a performance ininterrupta, deixando pouco espaço para a dúvida e o limite. Quando tudo precisa ser resolvido rapidamente, o corpo e o pensamento acabam carregando o peso do que não pôde ser dito.",
-                  "No espaço da análise, desacelerar e escutar o próprio sintoma permite transformar uma inquietação difusa em perguntas mais claras — abrindo margem para escolhas mais livres e menos reféns da urgência."
-            ]
+        id: "ansiedade-pede-palavra",
+        category: "Clínica Contemporânea",
+        title: "Quando a ansiedade pede palavra: olhando além do sintoma",
+        summary: "Em tempos de urgência constante, escutar o que a angústia anuncia pode abrir caminhos mais consistentes do que tentar apenas silenciá-la.",
+        content: [
+          "A ansiedade tornou-se uma das queixas mais presentes no consultório contemporâneo. Coração acelerado, insônia, sensação de estar sempre atrasado ou em dívida consigo mesmo: muitas vezes o primeiro impulso é buscar uma técnica imediata para desligar o mal-estar.",
+          "Embora o alívio seja um desejo legítimo, a psicanálise propõe um passo além. Em vez de tratar a ansiedade apenas como um defeito a ser eliminado, pergunta-se o que ela está tentando comunicar. Frequentemente, a angústia aparece justamente nos pontos em que conflitos, perdas não elaboradas ou exigências excessivas ainda não encontraram lugar na palavra.",
+          "Vivemos em uma cultura que valoriza a pressa e a performance ininterrupta, deixando pouco espaço para a dúvida e o limite. Quando tudo precisa ser resolvido rapidamente, o corpo e o pensamento acabam carregando o peso do que não pôde ser dito.",
+          "No espaço da análise, desacelerar e escutar o próprio sintoma permite transformar uma inquietação difusa em perguntas mais claras — abrindo margem para escolhas mais livres e menos reféns da urgência."
+        ]
       }
-];
-    /* __ARTICLES_DATA_END__ */
+    ];
 
-    // Estado interno da interface
-    let activePortraitTarget = 'hero';
-    let activeGallerySlot = 0;
     let currentLightboxIndex = 0;
     let toastTimer = null;
 
-    // Nomes esperados na pasta fotos/ para correspondência automática no upload múltiplo
-    const galleryFileMap = ['7.jpg', '03.jpg', '6.jpg', '5.jpg'];
-
     document.addEventListener('DOMContentLoaded', () => {
-      try {
-        const yearEl = document.getElementById('current-year');
-        if (yearEl) yearEl.textContent = new Date().getFullYear();
-
-        applyInitialConfigToDom();
-        renderArticles();
-        setupScrollReveal();
-        setupGalleryClickHandlers();
-        setupWhatsAppTracking();
-        setupFileInputs();
-        setupKeyboardNavigation();
-        verifyInitialImages();
-      } catch (err) {
-        console.error('Erro ao inicializar página:', err);
-      }
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+      setupGalleryClickHandlers();
+      setupWhatsAppTracking();
+      setupKeyboardNavigation();
+      verifyInitialImages();
     });
 
-    /* ==================== VERIFICAÇÃO INICIAL DE IMAGENS ==================== */
     function verifyInitialImages() {
       document.querySelectorAll('[data-img-slot] img').forEach((img) => {
         if (img.complete) {
-          if (img.naturalWidth > 0) {
-            handleImgLoad(img);
-          } else {
-            handleImgError(img);
-          }
+          if (img.naturalWidth > 0) handleImgLoad(img);
+          else handleImgError(img);
         }
       });
     }
 
-    /* ==================== NOTIFICAÇÕES TOAST ==================== */
     function showToast(message) {
       const toast = document.getElementById('toast');
       const msgEl = document.getElementById('toast-message');
       if (!toast || !msgEl) return;
-
       msgEl.textContent = message;
       toast.classList.remove('opacity-0', 'translate-y-3');
       toast.classList.add('opacity-100', 'translate-y-0');
-
       clearTimeout(toastTimer);
       toastTimer = setTimeout(() => {
         toast.classList.add('opacity-0', 'translate-y-3');
@@ -1431,34 +1316,27 @@
       }, 3400);
     }
 
-    /* ==================== RASTREAMENTO GOOGLE ADS & GA4 ==================== */
     function trackWhatsAppConversion(source) {
       try {
         const labelSource = source || 'whatsapp_button';
-        // Evento para Google Tag Manager (se presente)
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
           event: 'whatsapp_click',
           event_category: 'Contato',
           event_label: labelSource
         });
-
-        // Evento para Google Analytics 4 / Google Ads via gtag
         if (typeof window.gtag === 'function') {
           window.gtag('event', 'whatsapp_click', {
             event_category: 'engagement',
             event_label: labelSource
           });
-
           if (siteConfig.googleAdsId && siteConfig.googleAdsLabel) {
             window.gtag('event', 'conversion', {
               send_to: `${siteConfig.googleAdsId}/${siteConfig.googleAdsLabel}`
             });
           }
         }
-      } catch (err) {
-        // Falha silenciosa para nunca impedir abertura do WhatsApp
-      }
+      } catch (err) {}
     }
 
     function setupWhatsAppTracking() {
@@ -1470,44 +1348,11 @@
       });
     }
 
-    /* ==================== SINCRONIZAÇÃO DE DADOS ==================== */
-    function applyInitialConfigToDom() {
-      document.querySelectorAll('[data-field="phoneDisplay"]').forEach((el) => (el.textContent = siteConfig.phoneDisplay));
-      document.querySelectorAll('[data-field="email"]').forEach((el) => (el.textContent = siteConfig.email));
-      document.querySelectorAll('[data-field="address"]').forEach((el) => (el.textContent = siteConfig.address));
-      document.querySelectorAll('[data-field="hours"]').forEach((el) => (el.textContent = siteConfig.hours));
-      document.querySelectorAll('[data-email-link]').forEach((el) => el.setAttribute('href', `mailto:${siteConfig.email}`));
-
-      const mapsBtn = document.getElementById('maps-btn');
-      if (mapsBtn && siteConfig.mapsUrl) mapsBtn.setAttribute('href', siteConfig.mapsUrl);
-
-      const docBtn = document.getElementById('doctoralia-btn');
-      if (docBtn) {
-        if (siteConfig.doctoralia) {
-          docBtn.setAttribute('href', siteConfig.doctoralia);
-          docBtn.classList.remove('hidden');
-        } else {
-          docBtn.classList.add('hidden');
-        }
-      }
-
-      refreshWhatsAppLinks();
-      updateSeoSchema();
-    }
-
     function buildWhatsAppUrl(customText) {
       const text = encodeURIComponent(customText || siteConfig.whatsappMessage || '');
       return `https://wa.me/${siteConfig.phoneDigits}?text=${text}`;
     }
 
-    function refreshWhatsAppLinks() {
-      const url = buildWhatsAppUrl();
-      document.querySelectorAll('[data-whatsapp-link]').forEach((link) => {
-        link.setAttribute('href', url);
-      });
-    }
-
-    /* ==================== FORMULÁRIO DE CONTATO -> WHATSAPP ==================== */
     function handleContactFormSubmit(event) {
       event.preventDefault();
       try {
@@ -1515,53 +1360,22 @@
         const modality = document.getElementById('form-modality')?.value || 'Presencial ou Online';
         const period = document.getElementById('form-period')?.value || 'Flexível';
         const notes = (document.getElementById('form-notes')?.value || '').trim();
-
         let composed = `Olá, Fabio. Meu nome é ${name}. Encontrei seu site e gostaria de consultar horários para uma primeira entrevista.\n\n• Modalidade: ${modality}\n• Período preferido: ${period}`;
-        if (notes) {
-          composed += `\n• Observação: ${notes}`;
-        }
-
+        if (notes) composed += `\n• Observação: ${notes}`;
         trackWhatsAppConversion('contact_form_submit');
-        const url = buildWhatsAppUrl(composed);
-        window.open(url, '_blank', 'noopener,noreferrer');
+        window.open(buildWhatsAppUrl(composed), '_blank', 'noopener,noreferrer');
         showToast('Abrindo conversa preparada no WhatsApp...');
       } catch (err) {
-        console.error('Erro no envio do formulário:', err);
         showToast('Não foi possível abrir o WhatsApp automaticamente.');
       }
     }
 
-    /* ==================== ANIMAÇÃO DE SCROLL ==================== */
-    function setupScrollReveal() {
-      const elements = document.querySelectorAll('.reveal');
-      if (!('IntersectionObserver' in window)) {
-        elements.forEach((el) => el.classList.add('visible'));
-        return;
-      }
-
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('visible');
-              observer.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
-      );
-
-      elements.forEach((el) => observer.observe(el));
-    }
-
-    /* ==================== MENU MOBILE ==================== */
     function toggleMobileMenu() {
       const menu = document.getElementById('mobile-menu');
       const btn = document.getElementById('mobile-menu-btn');
       const iconOpen = document.getElementById('menu-icon-open');
       const iconClose = document.getElementById('menu-icon-close');
       if (!menu || !btn) return;
-
       const isHidden = menu.classList.contains('hidden');
       menu.classList.toggle('hidden', !isHidden);
       btn.setAttribute('aria-expanded', String(isHidden));
@@ -1577,7 +1391,6 @@
       const iconOpen = document.getElementById('menu-icon-open');
       const iconClose = document.getElementById('menu-icon-close');
       if (!menu) return;
-
       menu.classList.add('hidden');
       if (btn) btn.setAttribute('aria-expanded', 'false');
       if (iconOpen && iconClose) {
@@ -1586,29 +1399,40 @@
       }
     }
 
-    /* ==================== FAQ ACORDEÃO ==================== */
     function toggleFaq(button) {
       const item = button.closest('.accordion-item');
       if (!item) return;
-
       const isOpen = item.getAttribute('data-open') === 'true';
       document.querySelectorAll('#faq-list .accordion-item').forEach((other) => {
         other.setAttribute('data-open', 'false');
         const otherBtn = other.querySelector('button');
         if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
       });
-
       if (!isOpen) {
         item.setAttribute('data-open', 'true');
         button.setAttribute('aria-expanded', 'true');
       }
     }
 
-    /* ==================== COPIAR E-MAIL (SEM ALERT) ==================== */
     function copyEmail() {
       try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(siteConfig.email).then(
+            () => showToast('E-mail copiado para a área de transferência.'),
+            () => fallbackCopyEmail()
+          );
+        } else {
+          fallbackCopyEmail();
+        }
+      } catch (err) {
+        fallbackCopyEmail();
+      }
+    }
+
+    function fallbackCopyEmail() {
+      try {
         const temp = document.createElement('textarea');
-        temp.value = siteConfig.email || 'contato@fabiomeirelles.psc.br';
+        temp.value = siteConfig.email;
         temp.style.position = 'fixed';
         temp.style.opacity = '0';
         document.body.appendChild(temp);
@@ -1621,7 +1445,6 @@
       }
     }
 
-    /* ==================== TEXTOS E REFLEXÕES (BLOG + MODAL) ==================== */
     function escapeHtml(str) {
       return String(str || '')
         .replace(/&/g, '&amp;')
@@ -1633,71 +1456,22 @@
 
     function estimateReadTime(paragraphs) {
       const words = (paragraphs || []).join(' ').trim().split(/\s+/).filter(Boolean).length;
-      const mins = Math.max(1, Math.round(words / 180));
-      return `${mins} min de leitura`;
-    }
-
-    function renderArticles() {
-      const grid = document.getElementById('articles-grid');
-      if (grid) {
-        if (!articlesData.length) {
-          grid.innerHTML = '<p class="text-sm text-warmgray col-span-full text-center py-8">Nenhum texto publicado no momento.</p>';
-        } else {
-          grid.innerHTML = articlesData
-            .map((art, index) => {
-              const readTime = estimateReadTime(art.content);
-              return `
-                <article
-                  onclick="openArticleModal(${index})"
-                  class="group cursor-pointer bg-white/85 hover:bg-white rounded-3xl p-8 border border-sandDark/80 hover:border-terracotta/50 shadow-soft hover:shadow-editorial transition-all duration-300 flex flex-col justify-between"
-                >
-                  <div>
-                    <div class="flex items-center justify-between gap-2 text-[11px] uppercase tracking-[0.14em] mb-4">
-                      <span class="font-semibold text-terracotta">${escapeHtml(art.category)}</span>
-                      <span class="text-warmgray">${escapeHtml(readTime)}</span>
-                    </div>
-                    <h3 class="font-serif text-2xl sm:text-[1.7rem] font-medium text-charcoal group-hover:text-moss leading-snug mb-3 transition-colors">
-                      ${escapeHtml(art.title)}
-                    </h3>
-                    <p class="text-sm text-warmgray leading-relaxed">
-                      ${escapeHtml(art.summary)}
-                    </p>
-                  </div>
-                  <div class="pt-6 mt-6 border-t border-sandDark/50 flex items-center justify-between text-xs font-semibold text-moss">
-                    <span>Ler reflexão completa</span>
-                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform text-terracotta" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                    </svg>
-                  </div>
-                </article>
-              `;
-            })
-            .join('');
-        }
-      }
-
-      renderCustomizerArticlesList();
+      return `${Math.max(1, Math.round(words / 180))} min de leitura`;
     }
 
     function openArticleModal(index) {
       const art = articlesData[index];
       if (!art) return;
-
       const modal = document.getElementById('article-modal');
       const catEl = document.getElementById('modal-article-category');
       const timeEl = document.getElementById('modal-article-readtime');
       const titleEl = document.getElementById('modal-article-title');
       const bodyEl = document.getElementById('modal-article-body');
       if (!modal || !titleEl || !bodyEl) return;
-
       if (catEl) catEl.textContent = art.category || 'Reflexão';
       if (timeEl) timeEl.textContent = estimateReadTime(art.content);
       titleEl.textContent = art.title;
-      bodyEl.innerHTML = (art.content || [])
-        .map((p) => `<p>${escapeHtml(p)}</p>`)
-        .join('');
-
-      refreshWhatsAppLinks();
+      bodyEl.innerHTML = (art.content || []).map((p) => `<p>${escapeHtml(p)}</p>`).join('');
       modal.classList.remove('hidden');
       document.body.style.overflow = 'hidden';
     }
@@ -1711,117 +1485,6 @@
       }
     }
 
-    /* ==================== UPLOAD DE FOTOS (PREVIEW LOCAL SEM BASE64) ==================== */
-    function setupFileInputs() {
-      const portraitInput = document.getElementById('file-input-portrait');
-      const singleGalleryInput = document.getElementById('file-input-gallery-single');
-      const bulkGalleryInput = document.getElementById('file-input-gallery-bulk');
-
-      if (portraitInput) {
-        portraitInput.addEventListener('change', (e) => {
-          const file = e.target.files && e.target.files[0];
-          if (!file) return;
-          const objectUrl = URL.createObjectURL(file);
-          applyPreviewImage(activePortraitTarget === 'hero' ? 'img-hero' : 'img-about', objectUrl);
-          showToast(activePortraitTarget === 'hero' ? 'Retrato 1 carregado no preview.' : 'Retrato 2 carregado no preview.');
-          portraitInput.value = '';
-        });
-      }
-
-      if (singleGalleryInput) {
-        singleGalleryInput.addEventListener('change', (e) => {
-          const file = e.target.files && e.target.files[0];
-          if (!file) return;
-          const objectUrl = URL.createObjectURL(file);
-          applyGalleryPreviewImage(activeGallerySlot, objectUrl);
-          showToast(`Foto aplicada no espaço ${galleryFileMap[activeGallerySlot]}.`);
-          singleGalleryInput.value = '';
-        });
-      }
-
-      if (bulkGalleryInput) {
-        bulkGalleryInput.addEventListener('change', (e) => {
-          const files = Array.from(e.target.files || []).filter((f) => f.type.startsWith('image/'));
-          if (!files.length) return;
-
-          // Mapeamento inteligente pelo número/nome do arquivo (7/07, 03/3, 6/06, 5/05)
-          const slotMatchers = [
-            /^(0?7)(\D|$)/i,
-            /^(0?3)(\D|$)/i,
-            /^(0?6)(\D|$)/i,
-            /^(0?5)(\D|$)/i
-          ];
-
-          const assignedSlots = new Set();
-          const unmatchedFiles = [];
-
-          files.forEach((file) => {
-            const baseName = file.name.replace(/\.[^/.]+$/, '').trim();
-            let matchedIndex = -1;
-
-            for (let i = 0; i < slotMatchers.length; i++) {
-              if (!assignedSlots.has(i) && (slotMatchers[i].test(baseName) || baseName.toLowerCase().endsWith(galleryFileMap[i].replace('.jpg', '')))) {
-                matchedIndex = i;
-                break;
-              }
-            }
-
-            if (matchedIndex !== -1) {
-              assignedSlots.add(matchedIndex);
-              applyGalleryPreviewImage(matchedIndex, URL.createObjectURL(file));
-            } else {
-              unmatchedFiles.push(file);
-            }
-          });
-
-          // Preenche eventuais slots livres com arquivos que tinham outros nomes
-          unmatchedFiles.forEach((file) => {
-            for (let i = 0; i < galleryFileMap.length; i++) {
-              if (!assignedSlots.has(i)) {
-                assignedSlots.add(i);
-                applyGalleryPreviewImage(i, URL.createObjectURL(file));
-                break;
-              }
-            }
-          });
-
-          showToast(`${assignedSlots.size} foto(s) do consultório aplicada(s) no preview!`);
-          bulkGalleryInput.value = '';
-        });
-      }
-    }
-
-    function applyPreviewImage(imgId, objectUrl) {
-      const img = document.getElementById(imgId);
-      if (!img) return;
-      img.src = objectUrl;
-    }
-
-    function applyGalleryPreviewImage(slotIndex, objectUrl) {
-      const slot = document.querySelector(`.gallery-slot[data-slot-index="${slotIndex}"]`);
-      if (!slot) return;
-      const img = slot.querySelector('.gallery-img');
-      if (img) img.src = objectUrl;
-    }
-
-    function triggerPhotoUpload(target) {
-      activePortraitTarget = target;
-      const input = document.getElementById('file-input-portrait');
-      if (input) input.click();
-    }
-
-    function triggerGallerySingleUpload(slotIndex) {
-      activeGallerySlot = slotIndex;
-      const input = document.getElementById('file-input-gallery-single');
-      if (input) input.click();
-    }
-
-    function triggerBulkGalleryUpload() {
-      const input = document.getElementById('file-input-gallery-bulk');
-      if (input) input.click();
-    }
-
-    /* ==================== LIGHTBOX DA GALERIA ==================== */
     function setupGalleryClickHandlers() {
       document.querySelectorAll('.gallery-slot').forEach((slot) => {
         slot.addEventListener('click', () => {
@@ -1851,10 +1514,8 @@
       const items = getLoadedGalleryItems();
       const pos = items.findIndex((i) => i.index === slotIndex);
       if (pos === -1) return;
-
       currentLightboxIndex = pos;
       renderLightboxItem(items[pos]);
-
       const modal = document.getElementById('lightbox');
       if (modal) {
         modal.classList.remove('hidden');
@@ -1892,326 +1553,14 @@
       document.addEventListener('keydown', (e) => {
         const lightbox = document.getElementById('lightbox');
         const articleModal = document.getElementById('article-modal');
-
         if (lightbox && !lightbox.classList.contains('hidden')) {
           if (e.key === 'Escape') closeLightbox();
           if (e.key === 'ArrowRight') navigateLightbox(1);
           if (e.key === 'ArrowLeft') navigateLightbox(-1);
         } else if (articleModal && !articleModal.classList.contains('hidden')) {
           if (e.key === 'Escape') closeArticleModal();
-        } else if (e.key === 'Escape') {
-          closeCustomizer();
         }
       });
-    }
-
-    /* ==================== PAINEL PERSONALIZAR & EXPORTAR ==================== */
-    function openCustomizer(initialTab) {
-      const drawer = document.getElementById('customizer-drawer');
-      const backdrop = document.getElementById('customizer-backdrop');
-      if (!drawer || !backdrop) return;
-
-      if (initialTab) switchCustomizerTab(initialTab);
-      backdrop.classList.remove('hidden');
-      drawer.classList.add('drawer-open');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeCustomizer() {
-      const drawer = document.getElementById('customizer-drawer');
-      const backdrop = document.getElementById('customizer-backdrop');
-      if (!drawer || !backdrop) return;
-
-      drawer.classList.remove('drawer-open');
-      backdrop.classList.add('hidden');
-      document.body.style.overflow = '';
-    }
-
-    function switchCustomizerTab(tabName) {
-      ['dados', 'fotos', 'articles'].forEach((name) => {
-        const panel = document.getElementById(`tab-${name}`);
-        const btn = document.querySelector(`[data-tab-btn="${name}"]`);
-        if (panel) panel.classList.toggle('hidden', name !== tabName);
-        if (btn) {
-          if (name === tabName) {
-            btn.className = 'px-3.5 py-2 text-xs font-semibold rounded-t-xl border-b-2 border-moss text-moss bg-linen';
-          } else {
-            btn.className = 'px-3.5 py-2 text-xs font-medium rounded-t-xl border-b-2 border-transparent text-warmgray hover:text-moss';
-          }
-        }
-      });
-    }
-
-    function formatBrazilianPhone(digits) {
-      const local = digits.startsWith('55') && digits.length >= 12 ? digits.slice(2) : digits;
-      if (local.length === 11) {
-        return `(${local.slice(0, 2)}) ${local.slice(2, 7)}-${local.slice(7)}`;
-      }
-      if (local.length === 10) {
-        return `(${local.slice(0, 2)}) ${local.slice(2, 6)}-${local.slice(6)}`;
-      }
-      return digits || '(16) 99999-9999';
-    }
-
-    function updateWhatsApp(value) {
-      const onlyDigits = value.replace(/\D/g, '');
-      if (onlyDigits.length >= 10) {
-        siteConfig.phoneDigits = onlyDigits.startsWith('55') ? onlyDigits : '55' + onlyDigits;
-        siteConfig.phoneDisplay = formatBrazilianPhone(siteConfig.phoneDigits);
-      } else {
-        siteConfig.phoneDisplay = value.trim() || '(16) 99999-9999';
-      }
-      document.querySelectorAll('[data-field="phoneDisplay"]').forEach((el) => (el.textContent = siteConfig.phoneDisplay));
-      refreshWhatsAppLinks();
-      updateSeoSchema();
-    }
-
-    function updateWhatsAppMsg(value) {
-      siteConfig.whatsappMessage = value.trim();
-      refreshWhatsAppLinks();
-    }
-
-    function updateEmail(value) {
-      const clean = value.trim() || 'contato@fabiomeirelles.psc.br';
-      siteConfig.email = clean;
-      document.querySelectorAll('[data-field="email"]').forEach((el) => (el.textContent = clean));
-      document.querySelectorAll('[data-email-link]').forEach((el) => el.setAttribute('href', `mailto:${clean}`));
-      updateSeoSchema();
-    }
-
-    function updateSiteField(field, value) {
-      const clean = value.trim();
-      if (!clean) return;
-      siteConfig[field] = clean;
-      document.querySelectorAll(`[data-field="${field}"]`).forEach((el) => (el.textContent = clean));
-      updateSeoSchema();
-    }
-
-    function updateMapsUrl(value) {
-      const clean = value.trim();
-      const url = clean ? (/^https?:\/\//i.test(clean) ? clean : 'https://' + clean) : 'https://www.google.com/maps/search/?api=1&query=Ribeir%C3%A3o+Preto+SP';
-      siteConfig.mapsUrl = url;
-      const btn = document.getElementById('maps-btn');
-      if (btn) btn.setAttribute('href', url);
-    }
-
-    function updateDoctoralia(value) {
-      const clean = value.trim();
-      siteConfig.doctoralia = clean ? (/^https?:\/\//i.test(clean) ? clean : 'https://' + clean) : '';
-      const btn = document.getElementById('doctoralia-btn');
-      if (!btn) return;
-      if (siteConfig.doctoralia) {
-        btn.setAttribute('href', siteConfig.doctoralia);
-        btn.classList.remove('hidden');
-      } else {
-        btn.classList.add('hidden');
-      }
-    }
-
-    function updateGoogleAds() {
-      siteConfig.googleAdsId = (document.getElementById('input-ads-id')?.value || '').trim();
-      siteConfig.googleAdsLabel = (document.getElementById('input-ads-label')?.value || '').trim();
-    }
-
-    function updateSeoSchema() {
-      try {
-        const schemaEl = document.getElementById('seo-schema');
-        if (!schemaEl) return;
-        const data = JSON.parse(schemaEl.textContent);
-        data.telephone = `+${siteConfig.phoneDigits}`;
-        data.email = siteConfig.email;
-        data.address.streetAddress = siteConfig.address;
-        schemaEl.textContent = JSON.stringify(data, null, 2);
-      } catch (err) {
-        // Ignora silenciosamente caso JSON-LD não esteja acessível
-      }
-    }
-
-    /* ==================== GERENCIADOR DE TEXTOS NO PAINEL ==================== */
-    function renderCustomizerArticlesList() {
-      const list = document.getElementById('customizer-articles-list');
-      if (!list) return;
-
-      list.innerHTML = articlesData
-        .map(
-          (art, idx) => `
-          <div class="rounded-2xl bg-white border border-sandDark p-3.5 flex items-start justify-between gap-3">
-            <div class="min-w-0">
-              <p class="text-[10px] uppercase tracking-wider text-terracotta font-semibold">${escapeHtml(art.category)}</p>
-              <p class="text-xs font-semibold text-charcoal truncate mt-0.5">${escapeHtml(art.title)}</p>
-            </div>
-            <div class="flex items-center gap-1.5 shrink-0">
-              <button type="button" onclick="editArticle(${idx})" class="px-2.5 py-1 rounded-lg bg-sand hover:bg-sandDark text-moss text-[11px] font-medium transition-colors">Editar</button>
-              <button type="button" onclick="deleteArticle(${idx})" class="px-2.5 py-1 rounded-lg bg-red-50 hover:bg-red-100 text-red-700 text-[11px] font-medium transition-colors">Remover</button>
-            </div>
-          </div>
-        `
-        )
-        .join('');
-    }
-
-    function startNewArticle() {
-      const box = document.getElementById('article-editor-box');
-      if (!box) return;
-      document.getElementById('article-editor-heading').textContent = 'Adicionar Novo Texto';
-      document.getElementById('edit-article-index').value = '-1';
-      document.getElementById('edit-article-title').value = '';
-      document.getElementById('edit-article-category').value = 'Psicanálise';
-      document.getElementById('edit-article-summary').value = '';
-      document.getElementById('edit-article-content').value = '';
-      box.classList.remove('hidden');
-      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }
-
-    function editArticle(index) {
-      const art = articlesData[index];
-      const box = document.getElementById('article-editor-box');
-      if (!art || !box) return;
-
-      document.getElementById('article-editor-heading').textContent = 'Editar Texto';
-      document.getElementById('edit-article-index').value = String(index);
-      document.getElementById('edit-article-title').value = art.title || '';
-      document.getElementById('edit-article-category').value = art.category || '';
-      document.getElementById('edit-article-summary').value = art.summary || '';
-      document.getElementById('edit-article-content').value = (art.content || []).join('\n\n');
-      box.classList.remove('hidden');
-      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }
-
-    function cancelArticleEdit() {
-      const box = document.getElementById('article-editor-box');
-      if (box) box.classList.add('hidden');
-    }
-
-    function saveArticleEdit() {
-      const idx = Number(document.getElementById('edit-article-index').value);
-      const title = (document.getElementById('edit-article-title').value || '').trim();
-      const category = (document.getElementById('edit-article-category').value || 'Psicanálise').trim();
-      const summary = (document.getElementById('edit-article-summary').value || '').trim();
-      const rawContent = (document.getElementById('edit-article-content').value || '').trim();
-
-      if (!title || !rawContent) {
-        showToast('Preencha ao menos o título e o conteúdo do texto.');
-        return;
-      }
-
-      const paragraphs = rawContent
-        .split(/\n\s*\n/)
-        .map((p) => p.trim())
-        .filter(Boolean);
-
-      const newEntry = {
-        id: 'texto-' + Date.now(),
-        category,
-        title,
-        summary: summary || paragraphs[0].slice(0, 140) + '...',
-        content: paragraphs
-      };
-
-      if (idx >= 0 && idx < articlesData.length) {
-        articlesData[idx] = { ...articlesData[idx], ...newEntry, id: articlesData[idx].id };
-        showToast('Texto atualizado com sucesso.');
-      } else {
-        articlesData.push(newEntry);
-        showToast('Novo texto adicionado ao site.');
-      }
-
-      cancelArticleEdit();
-      renderArticles();
-    }
-
-    function deleteArticle(index) {
-      if (index < 0 || index >= articlesData.length) return;
-      articlesData.splice(index, 1);
-      renderArticles();
-      showToast('Texto removido.');
-    }
-
-    /* ==================== EXPORTAÇÃO: BAIXAR INDEX.HTML LIMPO ==================== */
-    function downloadReadyHtml() {
-      try {
-        updateGoogleAds();
-        const clone = document.documentElement.cloneNode(true);
-
-        // Garante visibilidade de todas as seções na versão exportada
-        clone.querySelectorAll('.reveal').forEach((el) => el.classList.add('visible'));
-
-        // Remove todos os elementos exclusivos do preview (painel, botões de editar, inputs de upload)
-        clone.querySelectorAll('.preview-only').forEach((el) => el.remove());
-
-        // Restaura caminhos leves e relativos (fotos/retrato-1.jpg, fotos/8.jpg, fotos/7.jpg, fotos/03.jpg, fotos/6.jpg, fotos/5.jpg)
-        clone.querySelectorAll('img[data-export-src]').forEach((img) => {
-          const canonicalSrc = img.getAttribute('data-export-src');
-          if (canonicalSrc) {
-            img.setAttribute('src', canonicalSrc);
-            img.classList.remove('hidden');
-          }
-        });
-
-        // Oculta os placeholders inicialmente na versão exportada (se alguma foto faltar, onerror restaura o placeholder)
-        clone.querySelectorAll('[data-img-slot]').forEach((slot) => {
-          const placeholder = slot.querySelector('[data-placeholder]');
-          if (placeholder) placeholder.classList.add('hidden');
-        });
-
-        // Garante que modais e overflow estejam limpos no arquivo baixado
-        const cloneBody = clone.querySelector('body');
-        if (cloneBody) cloneBody.style.overflow = '';
-        const articleModal = clone.querySelector('#article-modal');
-        if (articleModal) articleModal.classList.add('hidden');
-        const lightbox = clone.querySelector('#lightbox');
-        if (lightbox) lightbox.classList.add('hidden');
-
-        // Atualiza siteConfig e articlesData dentro do script exportado
-        const safeConfigJson = JSON.stringify(siteConfig, null, 6).replace(/<\/script/gi, '<\\/script');
-        const safeArticlesJson = JSON.stringify(articlesData, null, 6).replace(/<\/script/gi, '<\\/script');
-
-        clone.querySelectorAll('script').forEach((script) => {
-          if (script.textContent && script.textContent.includes('__SITE_CONFIG_START__')) {
-            script.textContent = script.textContent
-              .replace(
-                /\/\* __SITE_CONFIG_START__ \*\/[\s\S]*?\/\* __SITE_CONFIG_END__ \*\//,
-                `/* __SITE_CONFIG_START__ */\n    const siteConfig = ${safeConfigJson};\n    /* __SITE_CONFIG_END__ */`
-              )
-              .replace(
-                /\/\* __ARTICLES_DATA_START__ \*\/[\s\S]*?\/\* __ARTICLES_DATA_END__ \*\//,
-                `/* __ARTICLES_DATA_START__ */\n    let articlesData = ${safeArticlesJson};\n    /* __ARTICLES_DATA_END__ */`
-              );
-          }
-        });
-
-        let finalHtml = '<!DOCTYPE html>\n' + clone.outerHTML;
-
-        // Injeta a tag oficial do Google Ads no <head> se o usuário informou o ID (ex: AW-123456789)
-        if (siteConfig.googleAdsId) {
-          const safeId = siteConfig.googleAdsId.replace(/[^A-Za-z0-9_-]/g, '');
-          const adsSnippet = `<!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=${safeId}"><\/script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', '${safeId}');
-  <\/script>`;
-          finalHtml = finalHtml.replace('<!-- __GOOGLE_ADS_TAG_PLACEHOLDER__ -->', adsSnippet);
-        }
-
-        const blob = new Blob([finalHtml], { type: 'text/html;charset=utf-8' });
-        const url = URL.createObjectURL(blob);
-
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = 'index.html';
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        setTimeout(() => URL.revokeObjectURL(url), 1000);
-
-        showToast('Arquivo index.html pronto para publicar baixado!');
-      } catch (err) {
-        console.error('Erro ao exportar HTML:', err);
-        showToast('Ocorreu um erro ao gerar o arquivo HTML.');
-      }
     }
   </script>
 
